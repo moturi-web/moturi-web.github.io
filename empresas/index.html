@@ -1,0 +1,1347 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moturi para empresas | El programa de bienestar que tu equipo sí va a usar</title>
+<meta name="description" content="Ausentismo, presentismo y estrés le cuestan plata a tu empresa. Moturi lo trabaja con un programa de 8 a 12 semanas en cuatro ejes, dentro de la jornada y medido con datos. Diagnóstico gratuito. Buenos Aires.">
+<meta name="theme-color" content="#FBF8F3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131B17" media="(prefers-color-scheme: dark)">
+<!-- CAMBIAR al publicar: dominio real en canonical, og:url y og:image (URLs completas) -->
+<link rel="canonical" href="https://TU-DOMINIO/empresas/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Moturi">
+<meta property="og:title" content="Tu equipo pierde días, foco y energía. Y a la empresa le cuesta plata.">
+<meta property="og:description" content="Ausentismo, presentismo y estrés le cuestan plata a tu empresa. Moturi lo trabaja con un programa de 8 a 12 semanas en cuatro ejes, dentro de la jornada y medido con datos. Diagnóstico gratuito. Buenos Aires.">
+<meta property="og:url" content="https://TU-DOMINIO/empresas/">
+<meta property="og:image" content="https://TU-DOMINIO/assets/og-empresas.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Moturi", "url": "https://TU-DOMINIO/", "logo": "https://TU-DOMINIO/assets/logo.svg", "description": "Programas de bienestar integral en cuatro ejes: actividad física, meditación, nutrición y psicología. Para empresas y para personas.", "areaServed": "AR", "address": {"@type": "PostalAddress", "addressLocality": "Buenos Aires", "addressCountry": "AR"}, "founder": {"@type": "Person", "name": "Juan Faure Santamarina"}}, {"@type": "Service", "name": "Programa de bienestar para empresas", "provider": {"@type": "Organization", "name": "Moturi"}, "serviceType": "Bienestar corporativo", "areaServed": "AR", "description": "Programa de 8 a 12 semanas dentro de la jornada laboral, con diagnóstico gratuito, implementación en cuatro ejes e informe de resultados."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Desde qué tamaño de empresa trabajan?", "acceptedAnswer": {"@type": "Answer", "text": "Desde equipos de 15 personas. En empresas grandes se arranca con un área o una sede piloto, se mide y después se escala."}}, {"@type": "Question", "name": "¿Funciona si el equipo trabaja de forma remota o híbrida?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El programa puede ser presencial, virtual o híbrido. Las pausas activas, las meditaciones guiadas y los talleres funcionan bien por videollamada."}}, {"@type": "Question", "name": "¿Cuánto tiempo de la jornada ocupa?", "acceptedAnswer": {"@type": "Answer", "text": "Pausas activas de 10 a 15 minutos, meditaciones de 10 minutos y talleres cortos, en un calendario diseñado con RR. HH. según el ritmo de cada área."}}, {"@type": "Question", "name": "¿Qué pasa con la confidencialidad de los datos?", "acceptedAnswer": {"@type": "Answer", "text": "Las encuestas son anónimas y los resultados se entregan agregados por área, nunca por persona. Los espacios individuales son confidenciales."}}, {"@type": "Question", "name": "¿Qué incluye el diagnóstico gratuito?", "acceptedAnswer": {"@type": "Answer", "text": "Una encuesta anónima al equipo, una entrevista con RR. HH. y liderazgo, y un relevamiento del entorno. Dura entre 1 y 2 semanas, sin costo ni compromiso."}}, {"@type": "Question", "name": "¿Cómo se paga?", "acceptedAnswer": {"@type": "Answer", "text": "Por ciclo o por abono mensual, con factura. El presupuesto llega con la propuesta, después del diagnóstico."}}, {"@type": "Question", "name": "¿La meditación tiene algún componente religioso?", "acceptedAnswer": {"@type": "Answer", "text": "No. Son prácticas laicas basadas en la respiración y la atención, y participar es siempre opcional."}}]}]}</script>
+<style>
+/* =====================================================================
+   MOTURI — sistema visual compartido (empresas, personas, portada)
+   Paleta: crema de fondo, verde profundo para las bandas con foto, salvia como estructura,
+   un solo acento coral reservado para las acciones. Tipografía: Outfit.
+   ===================================================================== */
+:root{
+  --bg:#FBF8F3; --fg:#22302A; --muted:#5F6D66;
+  --surface:#F1F2EB; --surface-2:#E6EAE1; --line:#DCE1D7;
+  --deep:#1C2A24; --deep-2:#243530; --on-deep:#F3F1EA; --on-deep-muted:#C3CCC5;
+  --accent:#E8977D; --accent-fg:#2B2320;
+  --leaf:#3F7A58; --leaf-soft:#D5E7D8;
+  --sky:#4D7FA6; --sky-soft:#D9E6F1;
+  --mov:#BC5D43; --sun-soft:#F7DDD0;
+  --calm:#6A5BA6; --calm-soft:#E6E1F5;
+  --ok:#3F7A58; --bad:#B9553E;
+  --shadow:0 20px 50px -24px rgba(34,48,42,.25);
+  --logo:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 292.9 314.6%22%3E%3Cpath fill=%22%23000%22 fill-rule=%22evenodd%22 d=%22M113.4 309.6C111.9 309.6 110.3 309.5 110 309.4C109.7 309.3 108.9 309.3 108.3 309.3C107.7 309.3 106.5 309.1 105.7 309C104.9 308.9 103.9 308.8 103.5 308.8C103.1 308.8 102.2 308.6 101.5 308.5C100.9 308.4 99.6 308.1 98.8 308C96.1 307.5 93.7 307 92.8 306.8C92.3 306.6 91.3 306.4 90.4 306.2C89.6 306 87.9 305.5 86.6 305.1C85.3 304.6 83.4 304 82.4 303.7C71.9 300.3 59.1 293.3 49.7 285.8C36.3 275.1 26.2 262.8 18 247.2C13.9 239.5 8.8 224.6 7.6 216.8C7.5 216.5 7.3 215.2 7 213.8C6.7 212.5 6.5 211.1 6.5 210.9C6.5 210.6 6.4 209.9 6.2 209.2C6.1 208.5 6 207.7 6 207.3C6 206.9 5.9 205.9 5.7 205.2C5.6 204.3 5.5 203.3 5.5 202.4C5.5 201.5 5.4 200.2 5.3 199.5C5 197.5 5 187.4 5.3 185.1C5.4 184.2 5.5 183.1 5.5 182.4C5.5 181.4 5.6 180.7 6.3 176.2C6.4 175.3 6.5 174.4 6.5 174.1C6.5 173.3 7.7 166.9 8.5 164.1C9.5 159.9 11.3 154.2 13 149.6C16.1 141.3 21.4 131.7 27.4 123.1C29.9 119.7 31.2 118.1 35.2 113.2C39.7 107.6 40.3 105.5 38.8 100.7C38.1 98.5 36.7 94.2 35.3 89.8C34 85.6 32.3 79.8 32 78.6C31.9 78 31.6 77.1 31.4 76.6C30.6 73.9 29.4 68.8 28.8 65.9C27.9 60.7 28 61.8 28 55.2C28 47.8 28.2 45.7 30 39.8C35.3 21.4 53 6.7 71.2 5.6C71.9 5.5 73.1 5.4 73.8 5.3C75.5 5 169 5 171 5.2C171.6 5.3 173.2 5.4 174.7 5.5C176.1 5.6 177.6 5.7 178 5.7C178.3 5.8 179.1 5.9 179.7 6C180.3 6.1 181.2 6.2 181.6 6.3C182 6.4 182.8 6.6 183.5 6.8C197.4 9.9 207.8 17.8 215.5 30.9C218.3 35.7 220.5 42.6 221.5 49.8C221.7 51.9 221.8 58.5 221.5 59.7C221.4 60.1 221.3 61 221.3 61.7C220.9 65.7 218.8 73.5 215.2 84.4C214.3 87.3 213.2 90.3 212.9 91.3C212.6 92.3 212.1 93.7 211.8 94.4C211 96.5 211.1 96.9 212.7 97.8C216.8 100.1 223.5 105.6 226.2 108.9C226.7 109.6 227.4 110.4 227.6 110.8C231.6 115.5 234.9 123 235.8 128.9C235.9 129.7 236.1 130.6 236.1 131C236.2 131.4 236.3 132.2 236.3 132.9C236.5 135 236.4 134.9 239.8 136.6C248.7 141 254.5 148.1 257.9 158.6C258.4 160.3 258.6 161.2 259.1 163.9C260.1 169.6 258.9 178.4 256.4 183.4C255.5 185 255.6 185.5 256.7 187.1C259.6 191 262.1 196.7 262.7 200.8C262.7 201.1 262.9 201.9 263 202.6C264.9 212.8 260.8 224.6 252.2 233.5C248.9 236.9 242.6 240.8 237.7 242.4C235.5 243.1 235.4 243.4 235.9 246.4C236.8 250.5 236.2 256.9 234.5 262C230.3 275.4 218 286 205.3 287.3C204.6 287.3 203.9 287.4 203.8 287.5C203.7 287.5 202.4 287.6 200.9 287.6C197.5 287.7 197.4 287.7 196.2 289.7C190.6 299 179.4 306.2 167.1 308.5C165.2 308.8 155.9 308.9 154.4 308.6C142.6 306.2 137 300.9 136.5 292C136.3 289.4 136.4 106.9 136.5 103.8C136.9 94 143.6 85.2 153.2 81.7C156.2 80.6 161.3 79.9 163.9 80.2C164.7 80.3 165.9 80.4 166.6 80.5C168.5 80.7 171.3 81.4 175.2 82.9C176.9 83.5 177 83.4 178.4 79.1C180.1 73.8 183.1 64.5 184.3 60.9C187.1 52 181.5 43 172.2 41.7C170.1 41.3 80.2 41.3 77.8 41.6C73.7 42.1 72.2 42.7 69.5 45.1C64.8 49.4 63.5 54.6 65.6 61.3C66.9 65.4 68.3 70.2 69.2 73.6C69.8 75.8 70.9 79.7 71.8 82.6C72.1 83.6 72.6 85.1 72.8 86C74 89.8 74.6 90 79.7 87.9C80.6 87.5 82.8 86.8 84.6 86.2C86.3 85.7 88.6 85 89.6 84.7C91.6 84.1 92.1 83.9 95.8 83.2C100.7 82.2 101.6 82 103.4 81.8C104.5 81.6 106 81.4 106.8 81.2C107.6 81.1 108.7 81 109.2 81C109.6 81 110.8 80.9 111.7 80.7C113.1 80.5 113.8 80.5 117.4 80.5C121.7 80.6 121.8 80.6 122.1 81.2C122.4 81.7 122.4 308.6 122.1 309C121.8 309.7 120.4 309.8 113.4 309.6ZM164.2 295.8C164.7 295.7 165.6 295.6 166.2 295.5C168.1 295.2 172.1 293.8 174.9 292.3C186.8 285.9 192.2 271.8 187 260.7C184.4 255.1 179.2 250.6 174.3 249.7C170.2 249 168.6 247.3 168.6 243.8C168.6 238.1 174.8 235.7 182 238.7C191.4 242.6 198.4 251.1 201.1 262.1L201.7 264.4L201.7 269.4L201.8 274.3L202.1 274.5C203.1 275.3 208.1 273.8 211.6 271.8C217.5 268.2 222.2 261.5 223 255.5C223 255 223.2 253.9 223.3 253.1C223.5 251.7 223.5 251.6 223.3 249.7C223.1 248.6 223 247.4 222.9 247.1C221.9 238.3 214.3 228.8 204.4 224C196.2 220 188.9 219.2 180 221.3C166.2 224.6 154.2 239.5 150.1 258.4C149.9 259.2 149.8 260.1 149.8 260.4C149.8 260.6 149.6 261.4 149.5 262.1C149.3 263.4 149.2 263.8 149.3 276.4L149.3 289.3L149.6 290.3C150.6 293.4 152.7 294.7 158.1 295.6C159 295.8 159.8 295.9 160 295.9C160.8 296 163.3 296 164.2 295.8ZM234 230.3C239.4 228.6 243.5 225.4 247 220.2C248.9 217.5 250.5 213.4 250.5 211.4C250.5 211.1 250.6 210.2 250.7 209.3C251 207 250.6 203.8 249.6 200.8C246.1 190.2 234.1 183.2 224.7 186.3C223 186.8 222.4 187.2 220.4 188.5C218.7 189.7 218.1 190 217 190.2C210.2 191.7 205.8 184.6 210.4 179.7C212.8 177.1 218.5 174.1 221.9 173.6C222.2 173.5 223 173.4 223.7 173.2C224.9 173 225.4 173 229.2 173L233.3 173.1L235.8 173.7C238.5 174.4 240 174.9 242.2 176C245.8 177.7 246.4 176.9 246.5 170.2C246.6 158.7 239.9 149 229.1 145.5C225 144.2 224 142.6 224 137.7C224 131.1 221.8 124.8 217.6 119.4C213.1 113.6 206.3 109 199.1 106.9C195.5 105.9 195.1 106.2 195.8 109.3C196 110 196.1 111 196.2 111.5C196.2 112 196.4 113.3 196.5 114.2C196.7 116 196.7 118.6 196.4 119C196.4 119.1 196.3 119.9 196.3 120.8C196 124.4 194.4 129.2 192.4 132.5C190.1 136.2 187.5 138.9 181.7 143.7C179.9 145.2 178.7 147 177.8 149.5C176.1 154.1 173.5 155.8 169.5 154.8C164.8 153.6 163.6 148.5 166.6 142.3C168.3 138.8 170.4 136.5 175.6 132.4C181.6 127.6 184.1 122.5 183.6 115.4C183.3 109.5 181.4 105.1 177.4 100.8C172.4 95.5 167.1 93.3 160.7 94.1C154.6 94.9 150.9 98.3 149.6 104.2L149.2 106L149.3 147.5C149.3 191.6 149.2 189.8 149.9 189.9C150.2 189.9 150.5 189.6 151.4 188.3C158.1 178.4 166.4 172.4 181.3 166.7C192.8 162.4 197.1 159.1 198.8 153.1C200.4 147.6 205.9 145.8 209.4 149.8C211.8 152.3 211.8 155.7 209.6 160.6C205.9 168.7 199.1 173.9 184.9 179.3C175 183.1 170.5 186 164.9 191.8C158.6 198.5 153.9 207.9 151.1 219.4C149.4 226.4 149.7 228.2 152.1 225.1C160.2 214.6 173.5 207.3 185.2 206.9C189.3 206.8 193.5 206.9 194.8 207.2C195.1 207.3 195.9 207.4 196.5 207.5C198.5 207.7 203.4 209 205.7 210C215.9 214 223.9 220.3 229.6 228.7C231.2 231.1 231.3 231.2 234 230.3ZM240.4 103.5C239.3 103.2 240 101.7 245.1 93.1C247.3 89.4 252 82.9 256.2 77.9C256.6 77.4 257.3 76.5 257.9 75.9C258.4 75.2 259.4 74 260.2 73.1C263.3 69.3 262.2 69.1 257.1 72.5C253.2 75.2 245.8 82 243.2 85.2C242.5 86.1 242.1 86.6 239.8 89.4C238.8 90.5 233.6 97.4 232.5 99.1C231.5 100.5 230.7 100.6 230.6 99.3C230.5 98.9 230.4 98.1 230.2 97.5C230.1 96.8 230 96 230 95.6C230 95.3 229.9 94.4 229.8 93.7C229.4 91.8 229.4 87.8 229.7 86C229.9 85.3 230.1 83.9 230.3 82.9C233 68.7 245.5 56.9 264.8 50.4C272.2 47.8 275.7 47 283.4 45.7C287.7 45.1 288.1 45.3 287.5 48.8C286.9 52.1 286.2 55.4 285.7 57.2C285.5 58.2 285 60.1 284.7 61.3C282.4 70.2 278.8 78.5 274.2 85.6C271.1 90.3 264.8 96 259.4 99C255.2 101.4 249.5 103.2 246.5 103.3C246 103.3 244.8 103.3 243.7 103.4C241.6 103.6 240.7 103.7 240.4 103.5Z%22/%3E%3C/svg%3E"); --font:"Outfit","Helvetica Neue",Arial,sans-serif;
+  --ease:cubic-bezier(.22,.9,.3,1); --ease-out:cubic-bezier(.16,1,.3,1);
+  --r:22px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){
+  --bg:#131B17; --fg:#ECEFE8; --muted:#A4B0A8; --surface:#1B2420; --surface-2:#243029; --line:#2E3A34;
+  --deep:#0F1613; --deep-2:#182320; --on-deep:#F3F1EA; --on-deep-muted:#B9C3BC;
+  --accent:#EFA48B; --leaf:#8FC7A6; --leaf-soft:#1F3A2C; --sky:#93B9DD; --sky-soft:#1E3040; --mov:#F0A58A; --sun-soft:#3A2A24; --calm:#B7A8E6; --calm-soft:#2A2640;
+  --ok:#8FC7A6; --bad:#F0917A; --shadow:0 20px 50px -24px rgba(0,0,0,.65); color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#131B17; --fg:#ECEFE8; --muted:#A4B0A8; --surface:#1B2420; --surface-2:#243029; --line:#2E3A34;
+  --deep:#0F1613; --deep-2:#182320; --on-deep:#F3F1EA; --on-deep-muted:#B9C3BC;
+  --accent:#EFA48B; --leaf:#8FC7A6; --leaf-soft:#1F3A2C; --sky:#93B9DD; --sky-soft:#1E3040; --mov:#F0A58A; --sun-soft:#3A2A24; --calm:#B7A8E6; --calm-soft:#2A2640;
+  --ok:#8FC7A6; --bad:#F0917A; --shadow:0 20px 50px -24px rgba(0,0,0,.65); color-scheme:dark;
+}
+
+/* ---------- base ---------- */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,h4,p,figure,ul,ol,blockquote{margin:0}
+ul,ol{padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(2.5rem,5.6vw,4.4rem);font-weight:700}
+h2{font-size:clamp(1.9rem,3.9vw,3rem);font-weight:600}
+h3{font-size:1.25rem;font-weight:600;letter-spacing:-.01em}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+strong,b{font-weight:600}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.eyebrow{font-weight:600;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--leaf);display:flex;align-items:center;gap:.7rem}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor;border-radius:2px;transform-origin:left;transition:transform .8s var(--ease-out)}
+.lede{font-size:1.12rem;color:var(--muted);max-width:56ch}
+.note{font-size:.84rem;color:var(--muted)}
+section{padding-block:clamp(4.2rem,8.5vw,7rem);position:relative;scroll-margin-top:70px}
+.section-head{display:grid;gap:1rem;max-width:64ch;margin-bottom:clamp(2rem,5vw,3.2rem)}
+h1 em,h2 em{font-style:normal;color:var(--leaf)}
+.logo{display:inline-block;background:currentColor;-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat;aspect-ratio:292.9/314.6;flex:none}
+.band{background:var(--surface)}
+
+/* ---------- bandas con foto de fondo ---------- */
+.photo{position:relative;background:var(--deep);color:var(--on-deep);isolation:isolate;
+  --fg:var(--on-deep); --muted:var(--on-deep-muted); --bg:var(--deep); --surface:rgba(255,255,255,.07); --surface-2:rgba(255,255,255,.13); --line:rgba(255,255,255,.18);
+  --leaf:#9CCDAF; --leaf-soft:rgba(156,205,175,.18); --ok:#9CCDAF; --shadow:0 24px 60px -24px rgba(0,0,0,.6)}
+.photo .bgimg{position:absolute;inset:0;overflow:hidden;z-index:0}
+.photo .bgimg img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,center);transform:scale(1.08) translateY(var(--py,0));will-change:transform;filter:saturate(.82) contrast(1.04)}
+.photo.dim .bgimg img{filter:saturate(.7) blur(2px)}
+.photo .veil{position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(28,42,36,.97) 0%,rgba(28,42,36,.9) 42%,rgba(28,42,36,.66) 100%)}
+.photo.center .veil{background:linear-gradient(180deg,rgba(28,42,36,.9),rgba(28,42,36,.94))}
+.photo.soft .veil{background:linear-gradient(90deg,rgba(28,42,36,.95) 0%,rgba(28,42,36,.84) 50%,rgba(28,42,36,.55) 100%)}
+.photo.dim .veil{background:linear-gradient(180deg,rgba(28,42,36,.9),rgba(28,42,36,.93))}
+.photo h1,.photo h2,.photo .lede,.photo .hero-facts,.photo .eyebrow{text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.photo>.wrap{position:relative;z-index:1}
+.photo .eyebrow{color:var(--leaf)}
+.photo h1 em,.photo h2 em{color:var(--leaf)}
+.photo input[type=text],.photo input[type=email],.photo input[type=tel],.photo input[type=number],.photo select,.photo textarea{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.22);color:var(--on-deep)}
+.photo select option{color:#22302A}
+.glass{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+@media (max-width:880px){ .photo .veil{background:linear-gradient(180deg,rgba(28,42,36,.94),rgba(28,42,36,.9))!important} }
+
+/* ---------- reveals ---------- */
+.rv{transition:opacity .9s var(--ease-out),transform .9s var(--ease-out)}
+.rv.hide{opacity:0;transform:translateY(22px)}
+.rv.hide .eyebrow::before{transform:scaleX(0)}
+.rs>*{transition:opacity .8s var(--ease-out),transform .8s var(--ease-out)}
+.rs.hide>*{opacity:0;transform:translateY(18px)}
+.rs>*:nth-child(2){transition-delay:.09s}.rs>*:nth-child(3){transition-delay:.18s}.rs>*:nth-child(4){transition-delay:.27s}.rs>*:nth-child(5){transition-delay:.36s}.rs>*:nth-child(6){transition-delay:.45s}.rs>*:nth-child(7){transition-delay:.54s}
+.clip{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+.clip>span{display:block;transition:transform 1s var(--ease-out)}
+.hide .clip>span{transform:translateY(110%)}
+@media (prefers-reduced-motion:reduce){ .rv.hide,.rs.hide>*{opacity:1;transform:none} .hide .clip>span{transform:none} .rv.hide .eyebrow::before{transform:none} }
+
+/* ---------- botones ---------- */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font-weight:600;font-size:1rem;padding:.95rem 1.45rem;border-radius:999px;border:1.5px solid transparent;text-decoration:none;cursor:pointer;line-height:1;overflow:hidden;white-space:nowrap;transition:transform .25s var(--ease),box-shadow .25s var(--ease),color .25s,border-color .25s}
+.btn:hover{transform:translateY(-2px)} .btn:active{transform:translateY(0)}
+.btn-primary{background:var(--accent);color:var(--accent-fg);box-shadow:0 10px 30px -14px var(--accent)}
+.btn-primary::before{content:"";position:absolute;inset:0;background:#22302A;transform:translateX(-101%);transition:transform .45s var(--ease-out);border-radius:inherit}
+.btn-primary:hover::before{transform:translateX(0)} .btn-primary:hover{color:#FBF8F3}
+.btn>*{position:relative;z-index:1}
+.btn-ghost{border-color:var(--line);color:var(--fg);background:transparent}
+.btn-ghost:hover{border-color:var(--fg)}
+.photo .btn-ghost{border-color:rgba(255,255,255,.35);color:var(--on-deep)} .photo .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn svg{width:18px;height:18px;transition:transform .35s var(--ease-out);stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round} .btn:hover svg{transform:translateX(5px)}
+.btn-sm{padding:.7rem 1.1rem;font-size:.92rem}
+.btn-lg{padding:1.1rem 1.7rem;font-size:1.08rem}
+.btn:disabled{opacity:.6;cursor:wait;transform:none}
+@media (max-width:600px){ .btn{white-space:normal;text-align:center;max-width:100%;line-height:1.2} }
+.cta-note{font-size:.84rem;color:var(--muted)}
+.cta-note::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--ok);margin-right:.45rem;vertical-align:middle}
+.linkbtn{background:none;border:0;font:inherit;color:var(--muted);cursor:pointer;padding:.4rem 0;text-decoration:underline;text-underline-offset:3px}
+.linkbtn:hover{color:var(--fg)}
+.arrow-link{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;text-decoration:none;color:var(--leaf);font-size:.98rem}
+.arrow-link svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s var(--ease-out)}
+.arrow-link:hover svg{transform:translateY(4px)}
+
+/* ---------- nav ---------- */
+.progress{position:fixed;top:0;left:0;height:2px;width:100%;z-index:13;pointer-events:none}
+.progress i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:left;transform:scaleX(0)}
+.nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 84%,transparent);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.nav.scrolled{border-bottom-color:var(--line);box-shadow:0 8px 30px -22px rgba(0,0,0,.35)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:72px;transition:min-height .3s var(--ease)}
+.nav.scrolled .wrap{min-height:62px}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;font-weight:800;font-size:1.3rem;letter-spacing:.06em}
+.brand .logo{width:34px;color:var(--fg);transition:transform .6s var(--ease-out)}
+.brand:hover .logo{transform:rotate(-6deg) scale(1.06)}
+.brand small{font-weight:500;font-size:.72rem;letter-spacing:.14em;color:var(--muted);margin-left:.2rem;padding-left:.8rem;border-left:1px solid var(--line)}
+.nav-links{display:flex;gap:1.3rem;font-size:.92rem;font-weight:500;align-items:center}
+.nav-links a{white-space:nowrap}
+@media (max-width:1420px){ .brand small{display:none} .nav-links{gap:1rem;font-size:.86rem} .nav-links a.switch{padding:.35rem .65rem} }
+.nav .btn .s{display:none}
+@media (max-width:1420px){ .nav .btn .l{display:none} .nav .btn .s{display:inline} }
+.nav-links a{position:relative;text-decoration:none;color:var(--muted);padding-block:.3rem;transition:color .2s}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease-out)}
+.nav-links a:hover,.nav-links a.active{color:var(--fg)}
+.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1);transform-origin:left}
+.nav-links a.switch{font-size:.82rem;color:var(--leaf);border:1px solid var(--line);border-radius:999px;padding:.4rem .8rem}
+.nav-links a.switch::after{display:none}
+.nav .right{display:flex;align-items:center;gap:.6rem}
+.nav .btn{padding:.72rem 1.15rem;font-size:.92rem}
+.icon-btn{display:inline-grid;place-items:center;background:none;border:1.5px solid var(--line);border-radius:12px;width:44px;height:44px;cursor:pointer;color:var(--fg);transition:border-color .2s,transform .4s var(--ease-out)}
+.icon-btn:hover{border-color:var(--fg)}
+#theme:hover{transform:rotate(-14deg)}
+.icon-btn svg{width:20px;height:20px}
+.nav-toggle{display:none}
+@media (max-width:1080px){
+  .nav-links{display:none} .nav .btn-primary{display:none} .nav-toggle{display:inline-grid}
+  .nav.open .nav-links{display:grid;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);padding:1.2rem max(18px,env(safe-area-inset-left)) 1.6rem;gap:1.1rem;font-size:1.1rem;align-items:start}
+  .nav-links a.switch{justify-self:start}
+}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:8;display:none;gap:.6rem;padding:.7rem max(18px,env(safe-area-inset-right)) calc(.7rem + env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .4s var(--ease-out)}
+.sticky-cta.show{transform:translateY(0)}
+.sticky-cta .btn-primary{flex:1}
+.sticky-cta .g{flex:none;width:50px;border:1.5px solid var(--line);border-radius:999px;background:transparent;display:grid;place-items:center;cursor:pointer}
+.sticky-cta .g svg{width:20px;height:20px;stroke:var(--fg);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:1080px){ .sticky-cta{display:flex} }
+
+/* ---------- hero con foto ---------- */
+.hero{min-height:min(88vh,820px);display:grid;align-items:center;padding-block:clamp(3rem,7vw,5.5rem)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4.5rem);align-items:center;width:100%}
+.hero-copy{display:grid;gap:1.3rem}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em;margin-bottom:-.08em}
+.hero h1 .w>span{display:inline-block;animation:rise 1s var(--ease-out) both}
+.hero .eyebrow,.hero .lede,.hero-actions,.hero-facts,.cta-row,.hero-side{animation:fade-up 1s var(--ease-out) both}
+.hero .eyebrow{animation-delay:.05s}.hero .lede{animation-delay:.55s}.hero-actions{animation-delay:.7s}.cta-row{animation-delay:.8s}.hero-facts{animation-delay:.9s}.hero-side{animation-delay:.6s}
+@keyframes rise{from{transform:translateY(110%)}to{transform:translateY(0)}}
+@keyframes fade-up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.hero .lede{color:var(--on-deep-muted);font-size:clamp(1.1rem,1.6vw,1.3rem);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.2rem 2.2rem;margin-top:.4rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.2)}
+.fact{display:grid;gap:.1rem}
+.fact b{font-size:1.5rem;font-weight:700;letter-spacing:-.02em}
+.fact span{font-size:.85rem;color:var(--on-deep-muted)}
+.hero-side{display:grid;gap:.9rem;padding:1.6rem;border-radius:var(--r)}
+.hero-side .k{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--on-deep-muted);font-weight:600}
+.hero-side .big{font-weight:800;font-size:clamp(2.2rem,3.8vw,3.1rem);letter-spacing:-.04em;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.hero-side .big small{font-weight:500;font-size:1rem;letter-spacing:0;color:var(--on-deep-muted);margin-left:.4rem}
+.hero-side p{font-size:.95rem;color:var(--on-deep-muted)}
+.hero-side .mini{display:grid;gap:.6rem}
+.hero-side .mini label{display:flex;justify-content:space-between;font-size:.86rem;font-weight:600;gap:1rem}
+.hero-side .mini output{color:var(--leaf)}
+.hero-side input[type=range]{width:100%;accent-color:var(--accent);margin:0;height:24px;cursor:pointer}
+.suena{display:grid;gap:.5rem}
+.s-item{text-align:left;font:inherit;font-size:.95rem;font-weight:500;color:var(--on-deep);background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.18);border-radius:14px;padding:.75rem .9rem .75rem 2.6rem;cursor:pointer;position:relative;transition:border-color .2s,background .2s,transform .3s var(--ease-out)}
+.s-item::before{content:"";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:6px;border:2px solid rgba(255,255,255,.35);transition:background .2s,border-color .2s}
+.s-item:hover{border-color:rgba(255,255,255,.5);transform:translateX(3px)}
+.s-item.on{border-color:var(--accent);background:rgba(232,151,125,.14)}
+.s-item.on::before{background:var(--accent);border-color:var(--accent);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B2320' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7'/%3E%3C/svg%3E");background-size:13px;background-repeat:no-repeat;background-position:center}
+.scroll-cue{display:flex;justify-content:center;margin-top:1.6rem;animation:fade-up 1s var(--ease-out) 1.6s both}
+.scroll-cue a{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--on-deep-muted);text-decoration:none;letter-spacing:.06em;text-transform:uppercase}
+.scroll-cue svg{width:16px;height:16px;animation:nudge 2.2s ease-in-out infinite;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+@media (max-width:880px){ .hero{min-height:0} .hero .wrap{grid-template-columns:1fr} }
+@media (prefers-reduced-motion:reduce){ .hero h1 .w>span,.hero .eyebrow,.hero .lede,.hero-actions,.hero-facts,.cta-row,.hero-side,.scroll-cue{animation:none} }
+
+/* ---------- franja de confianza ---------- */
+.trust{border-block:1px solid var(--line);background:var(--surface);padding-block:1.1rem}
+.trust ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem 2rem}
+.trust li{display:flex;gap:.75rem;align-items:center;font-size:.92rem;font-weight:500;min-width:0}
+.trust li svg{width:24px;height:24px;flex:none;color:var(--leaf);stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:960px){ .trust ul{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:560px){ .trust ul{grid-template-columns:1fr} }
+
+/* ---------- el problema: tarjetas de dolor + datos ---------- */
+.pains{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+@media (max-width:1000px){ .pains{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:560px){ .pains{grid-template-columns:1fr} }
+.pain{border-radius:var(--r);padding:1.4rem 1.3rem;display:grid;gap:.7rem;align-content:start;background:var(--surface);border:1px solid var(--line);transition:transform .5s var(--ease-out),background .3s}
+.pain:hover{transform:translateY(-4px);background:var(--surface-2)}
+.pain i{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(255,255,255,.1);color:var(--leaf)}
+.pain i svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.pain h3{font-size:1.12rem}
+.pain p{font-size:.95rem;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+@media (max-width:880px){ .stats{grid-template-columns:1fr} }
+.stat{position:relative;border-radius:var(--r);padding:1.5rem 1.5rem 1.4rem;display:grid;gap:.4rem;align-content:start;min-width:0;overflow:hidden;background:var(--surface);border:1px solid var(--line)}
+.stat::after{content:"";position:absolute;inset:auto 0 0 0;height:3px;background:var(--leaf);transform:scaleX(0);transform-origin:left;transition:transform 1.4s var(--ease-out) .3s}
+.stat.in::after{transform:scaleX(1)}
+.stat b{font-weight:800;letter-spacing:-.04em;line-height:.9;font-variant-numeric:tabular-nums;font-size:clamp(2.4rem,4.6vw,3.4rem);color:var(--leaf)}
+.stat p{font-size:.97rem}
+.stat small{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:.3rem}
+
+/* ---------- calculadora del costo ---------- */
+.cost{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);align-items:stretch}
+@media (max-width:880px){ .cost{grid-template-columns:1fr} }
+.cost-in{display:grid;gap:1.2rem;padding:clamp(1.3rem,3vw,2rem);border-radius:var(--r)}
+.ctl{display:grid;gap:.45rem}
+.ctl-head{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;font-size:.95rem}
+.ctl-head label{font-weight:600}
+.ctl-head output{font-variant-numeric:tabular-nums;font-weight:700;color:var(--leaf)}
+.ctl input[type=range]{width:100%;accent-color:var(--accent);height:28px;cursor:pointer;margin:0}
+.ctl input[type=number]{font-variant-numeric:tabular-nums}
+.ctl small{color:var(--muted);font-size:.8rem}
+.cost-out{display:grid;gap:1rem;align-content:start}
+.out-card{position:relative;border-radius:var(--r);padding:1.4rem 1.5rem 1.3rem;display:grid;gap:.3rem;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.out-card.hi{background:rgba(232,151,125,.14);border-color:rgba(232,151,125,.4)}
+.out-card .k{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--on-deep-muted);font-weight:600}
+.out-card b{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:800;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums;color:#fff}
+.out-card.hi b{color:#FFD9CC}
+.out-card span{color:var(--on-deep-muted);font-size:.9rem}
+.formula{font-size:.84rem;color:var(--on-deep-muted);line-height:1.55}
+.formula code{font-family:inherit;background:rgba(255,255,255,.1);padding:.1rem .4rem;border-radius:6px;color:var(--on-deep)}
+
+/* ---------- comparativa ---------- */
+.compare{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--surface)}
+.compare-scroll{overflow-x:auto}
+.compare table{width:100%;border-collapse:collapse;font-size:.95rem;min-width:620px}
+.compare caption{text-align:left;padding:1.1rem 1.1rem .2rem;font-weight:600;font-size:1.05rem}
+.compare th,.compare td{padding:.9rem 1.1rem;text-align:center;border-top:1px solid var(--line)}
+.compare thead th{border-top:0;padding-block:1.1rem;color:var(--muted);font-weight:600;font-size:.86rem}
+.compare th:first-child,.compare td:first-child{text-align:left;font-weight:500}
+.compare .you{background:var(--bg);font-weight:600}
+.compare thead .you{color:var(--leaf)}
+.compare .y,.compare .n,.compare .p{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;font-size:.8rem;font-weight:700}
+.compare .y{background:var(--leaf-soft);color:var(--ok)}
+.compare .n{background:var(--surface-2);color:var(--muted)}
+.compare .p{background:var(--sun-soft);color:#22302A;width:auto;min-width:26px;padding:0 .5rem;border-radius:999px;white-space:nowrap}
+.compare tbody tr{transition:opacity .6s var(--ease-out),transform .6s var(--ease-out)}
+.compare.hide tbody tr{opacity:0;transform:translateX(-8px)}
+.compare tbody tr:nth-child(2){transition-delay:.08s}.compare tbody tr:nth-child(3){transition-delay:.16s}.compare tbody tr:nth-child(4){transition-delay:.24s}.compare tbody tr:nth-child(5){transition-delay:.32s}.compare tbody tr:nth-child(6){transition-delay:.4s}
+@media (max-width:700px){
+  .compare table{min-width:0;table-layout:fixed}
+  .compare th:first-child,.compare td:first-child{width:40%;padding-left:.9rem;font-size:.86rem;line-height:1.35}
+  .compare th,.compare td{padding:.75rem .3rem}
+  .compare thead th{font-size:.68rem;line-height:1.2;padding-block:.9rem}
+  .compare caption{font-size:.98rem;padding:.9rem .9rem .1rem}
+  .compare .y,.compare .n,.compare .p{width:24px;height:24px;font-size:.7rem} .compare .p{font-size:.64rem;padding:0 .35rem}
+}
+
+/* ---------- la solución: pilares con foto ---------- */
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+@media (max-width:1000px){ .pillars{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:600px){ .pillars{grid-template-columns:1fr} }
+.pillar{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;min-width:0;transition:transform .55s var(--ease-out),box-shadow .55s var(--ease-out)}
+.pillar:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.pillar figure{aspect-ratio:16/11;overflow:hidden;position:relative}
+.pillar figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease-out)}
+.pillar:hover figure img{transform:scale(1.05)}
+.pillar figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(28,42,36,.55))}
+.pillar .idx{position:absolute;left:1rem;top:1rem;z-index:1;font-size:.68rem;letter-spacing:.14em;color:#fff;font-weight:700;background:rgba(28,42,36,.55);padding:.3rem .6rem;border-radius:999px;backdrop-filter:blur(6px)}
+.pillar-ico{position:absolute;right:1rem;bottom:-22px;z-index:2;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}
+.pillar-ico svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.p-nut .pillar-ico{background:#D5E7D8;color:#3F7A58} .p-mov .pillar-ico{background:#F7DDD0;color:#BC5D43} .p-psi .pillar-ico{background:#D9E6F1;color:#4D7FA6} .p-med .pillar-ico{background:#E6E1F5;color:#6A5BA6}
+.pillar .body{padding:1.5rem 1.3rem 1.4rem;display:grid;gap:.7rem;align-content:start}
+.pillar h3{font-size:1.2rem}
+.pillar p{color:var(--muted);font-size:.95rem}
+.pillar ul{display:grid;gap:.4rem;font-size:.92rem}
+.pillar li{display:flex;gap:.6rem;align-items:flex-start}
+.pillar li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;margin-top:.55rem;background:currentColor}
+.p-nut li::before{color:var(--leaf)}.p-mov li::before{color:var(--mov)}.p-psi li::before{color:var(--sky)}.p-med li::before{color:var(--calm)}
+.pillar .nota{font-size:.8rem;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.chips span{font-size:.84rem;font-weight:600;padding:.5rem .9rem;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+
+/* ---------- beneficios ---------- */
+.benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+@media (max-width:1000px){ .benefits{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:560px){ .benefits{grid-template-columns:1fr} }
+.benefit{border-radius:var(--r);padding:1.5rem 1.4rem;display:grid;gap:.7rem;align-content:start;transition:transform .5s var(--ease-out)}
+.benefit:hover{transform:translateY(-4px)}
+.benefit i{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:rgba(156,205,175,.16);color:var(--leaf)}
+.benefit i svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.benefit h3{font-size:1.15rem}
+.benefit p{font-size:.95rem;color:var(--muted)}
+.benefit .how{margin-top:.2rem;padding-top:.7rem;border-top:1px solid rgba(255,255,255,.14);font-size:.8rem;color:var(--on-deep-muted)}
+.benefit .how b{color:var(--leaf);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.68rem;display:block;margin-bottom:.15rem}
+
+/* ---------- proceso ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.6rem;counter-reset:step}
+@media (max-width:980px){ .steps{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:560px){ .steps{grid-template-columns:1fr} }
+.step{position:relative;padding-top:1.5rem;display:grid;gap:.6rem;min-width:0;align-content:start}
+.step::after{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:var(--line)}
+.step i{position:absolute;left:0;top:0;height:2px;width:100%;background:var(--leaf);transform:scaleX(0);transform-origin:left;transition:transform 1.2s var(--ease-out);z-index:1}
+.steps.in .step:nth-child(1) i{transform:scaleX(1);transition-delay:.1s}.steps.in .step:nth-child(2) i{transform:scaleX(1);transition-delay:.5s}.steps.in .step:nth-child(3) i{transform:scaleX(1);transition-delay:.9s}.steps.in .step:nth-child(4) i{transform:scaleX(1);transition-delay:1.3s}
+.step::before{counter-increment:step;content:counter(step,decimal-leading-zero);font-weight:800;font-size:2.4rem;letter-spacing:-.04em;line-height:1;color:var(--leaf)}
+.step .dur{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.tag{display:inline-block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;padding:.3rem .6rem;border-radius:999px;background:var(--sun-soft);color:#22302A}
+.tag.green{background:var(--leaf-soft);color:var(--leaf)}
+.tag.accent{background:var(--accent);color:var(--accent-fg)}
+.step p{color:var(--muted);font-size:.95rem}
+
+/* ---------- informe (maqueta) ---------- */
+.two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+@media (max-width:880px){ .two-col{grid-template-columns:1fr} }
+.report{background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;transition:transform .6s var(--ease-out)}
+.report:hover{transform:translateY(-4px) rotate(-.4deg)}
+.report-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.3rem;border-bottom:1px solid var(--line);background:var(--surface)}
+.report-head b{font-size:.95rem}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;padding:1.1rem 1.3rem 0}
+.kpi{background:var(--surface);border-radius:12px;padding:.8rem .8rem .7rem;display:grid;gap:.3rem;min-width:0;align-content:space-between}
+.kpi span{font-size:.66rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:600;line-height:1.25}
+.kpi b{font-size:1.25rem;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.kpi b.up{color:var(--ok)}
+@media (max-width:560px){ .kpis{grid-template-columns:repeat(2,minmax(0,1fr))} }
+.chart{padding:1rem 1.3rem 1.2rem;display:grid;gap:.5rem}
+.chart .t{font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between}
+.chart svg{width:100%;height:auto;display:block;overflow:visible}
+.chart .cb{fill:var(--leaf);transform-origin:bottom;transform:scaleY(0);transition:transform .9s var(--ease-out)}
+.report.in .chart .cb{transform:scaleY(1)}
+.chart .grid{stroke:var(--line);stroke-width:1}
+.chart text{fill:var(--muted);font-size:10px;font-family:var(--font)}
+.metrics{display:grid;gap:.65rem;font-size:.97rem;margin-top:1.4rem}
+.metrics li{display:flex;gap:.7rem;align-items:flex-start}
+.metrics li::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;background:var(--leaf-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233F7A58' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7'/%3E%3C/svg%3E") center/11px no-repeat;margin-top:.2rem}
+.conf{margin-top:1.4rem;display:flex;gap:.8rem;align-items:flex-start;background:var(--surface);border-radius:16px;padding:.9rem 1rem;font-size:.9rem;color:var(--muted)}
+.conf svg{width:22px;height:22px;flex:none;stroke:var(--leaf);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;margin-top:.1rem}
+
+/* ---------- autodiagnóstico ---------- */
+.tool{background:var(--surface);border-radius:28px;padding:clamp(1.4rem,3.5vw,2.6rem);display:grid;gap:1.4rem;box-shadow:var(--shadow);position:relative;overflow:hidden;border:1px solid var(--line)}
+.tool-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 1.5rem;align-items:end}
+.tool-head h3{font-size:1.4rem}
+.prog{display:flex;gap:.4rem;align-items:center;font-size:.8rem;color:var(--muted);font-weight:600}
+.prog i{display:block;width:34px;height:4px;border-radius:2px;background:var(--line);transition:background .3s}
+.prog i.done{background:var(--leaf)}
+.qa{display:grid;gap:1.1rem;min-height:190px}
+.qa .q{font-size:clamp(1.2rem,2.2vw,1.55rem);font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+.opts{display:grid;gap:.7rem}
+.opt{display:flex;align-items:center;gap:.9rem;text-align:left;font-size:1rem;padding:1rem 1.1rem;border-radius:16px;border:1.5px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer;transition:border-color .2s,transform .3s var(--ease-out),background .2s}
+.opt:hover{border-color:var(--leaf);transform:translateX(4px)}
+.opt::before{content:"";width:20px;height:20px;border-radius:50%;border:2px solid var(--line);flex:none;transition:border-color .2s,background .2s,box-shadow .2s}
+.opt:hover::before{border-color:var(--leaf)}
+.opt.sel{border-color:var(--leaf);background:var(--leaf-soft)}
+.opt.sel::before{background:var(--leaf);border-color:var(--leaf);box-shadow:inset 0 0 0 4px var(--bg)}
+.qa-nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.85rem;color:var(--muted)}
+.qa-nav kbd{font:inherit;border:1px solid var(--line);border-radius:6px;padding:.05rem .4rem;margin:0 .1rem}
+.slide-in{animation:slide .45s var(--ease-out) both}
+@keyframes slide{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:translateX(0)}}
+.result{display:none;gap:1.3rem}
+.result.on{display:grid}
+.result-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.6rem;align-items:start}
+@media (max-width:760px){ .result-grid{grid-template-columns:1fr} }
+.bars{display:grid;gap:.9rem}
+.bar{display:grid;grid-template-columns:118px 1fr auto;gap:.2rem .9rem;align-items:center;font-size:.95rem}
+.bar .track{height:12px;border-radius:6px;background:var(--surface-2);overflow:hidden}
+.bar .fill{height:100%;width:0;border-radius:6px;background:var(--c);transition:width 1.3s var(--ease-out)}
+.bar b{font-size:.82rem;min-width:9ch;text-align:right;color:var(--muted);font-weight:600}
+.reco{background:var(--bg);border-radius:20px;padding:1.3rem 1.3rem 1.4rem;display:grid;gap:.7rem;border:1.5px solid var(--line)}
+.reco .k{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf);font-weight:600}
+.reco h4{font-size:1.15rem;font-weight:600;letter-spacing:-.01em}
+.reco p{color:var(--muted);font-size:.95rem}
+.reco .btn{justify-self:start;margin-top:.3rem}
+.mailrow{display:grid;gap:.6rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.mailrow form{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.mailrow input[type=email]{flex:1;min-width:220px}
+
+/* ---------- inputs ---------- */
+input[type=text],input[type=email],input[type=tel],input[type=number],select,textarea{width:100%;font-size:1rem;padding:.85rem 1rem;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--fg);transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--leaf);box-shadow:0 0 0 4px color-mix(in srgb,var(--leaf) 16%,transparent)}
+input.err{border-color:var(--bad)}
+label.f{display:block;font-weight:600;font-size:.86rem}
+label.f>input,label.f>select,label.f>textarea{margin-top:.4rem}
+label.f>.err-msg{margin-top:.3rem}
+label.f small{font-weight:400;color:var(--muted);font-size:.8rem}
+.err-msg{font-size:.8rem;color:var(--bad);display:none;font-weight:500}
+.err-msg.on{display:block}
+.hp{position:absolute;left:-9999px;top:-9999px;height:0;width:0;opacity:0}
+
+/* ---------- formatos ---------- */
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;align-items:stretch}
+@media (max-width:880px){ .tiers{grid-template-columns:1fr} }
+.tier{position:relative;background:var(--surface);border:1.5px solid var(--line);border-radius:26px;padding:1.8rem 1.6rem 1.7rem;display:flex;flex-direction:column;gap:.9rem;min-width:0;transition:transform .55s var(--ease-out),box-shadow .55s var(--ease-out)}
+.tier:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.tier.feat{border-color:var(--leaf);background:var(--bg)}
+.tier .k{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+.tier.feat .k{color:var(--leaf)}
+.tier .k .tag{margin-left:auto}
+.tier-ico{width:44px;height:44px;border-radius:14px;background:var(--leaf-soft);color:var(--leaf);display:grid;place-items:center;flex:none;transition:transform .5s var(--ease-out)}
+.tier:hover .tier-ico{transform:rotate(-6deg) scale(1.06)}
+.tier-ico svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tier.feat .tier-ico{background:var(--leaf);color:#fff}
+.tier h3{font-size:1.4rem}
+.tier .dur{font-size:.95rem;color:var(--muted)}
+.tier .big{font-weight:800;font-size:2.3rem;letter-spacing:-.04em;line-height:1;color:var(--fg)}
+.tier .big small{font-weight:500;font-size:1rem;letter-spacing:0;color:var(--muted);margin-left:.3rem}
+.tier ul{display:grid;gap:.45rem;font-size:.93rem}
+.tier li{display:flex;gap:.6rem;align-items:flex-start}
+.tier li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--leaf);margin-top:.55rem}
+.tier .for{margin-top:.2rem;padding-top:.9rem;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+.tier .for b{color:var(--fg)}
+.tier .btn{margin-top:auto}
+.pricing-note{margin-top:1.5rem;display:grid;gap:.3rem;max-width:70ch}
+
+/* ---------- ticker ---------- */
+.ticker{border-block:1px solid var(--line);padding-block:.95rem;overflow:hidden;position:relative;background:var(--surface)}
+.ticker::before,.ticker::after{content:"";position:absolute;top:0;bottom:0;width:80px;z-index:1;pointer-events:none}
+.ticker::before{left:0;background:linear-gradient(90deg,var(--surface),transparent)} .ticker::after{right:0;background:linear-gradient(-90deg,var(--surface),transparent)}
+.ticker-track{display:flex;gap:3rem;width:max-content;animation:ticker 60s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-track span{font-weight:600;font-size:1rem;letter-spacing:.02em;white-space:nowrap;display:flex;align-items:center;gap:3rem;color:var(--muted)}
+.ticker-track span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--leaf)}
+@keyframes ticker{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){ .ticker-track{animation:none} }
+
+/* ---------- equipo ---------- */
+.founder{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+@media (max-width:880px){ .founder{grid-template-columns:1fr} }
+.portrait{aspect-ratio:4/5;border-radius:28px;background:var(--surface);position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 20%;transition:transform 1.2s var(--ease-out)}
+.portrait:hover img{transform:scale(1.03)}
+.portrait .badge{position:absolute;right:1rem;bottom:1rem;width:50px;height:50px;border-radius:50%;background:rgba(251,248,243,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;box-shadow:0 8px 24px -12px rgba(0,0,0,.5)}
+.portrait .badge .logo{width:26px;color:#22302A}
+@media (max-width:880px){ .portrait{max-width:420px;justify-self:center} }
+blockquote{font-size:clamp(1.35rem,2.5vw,1.9rem);font-weight:500;line-height:1.28;letter-spacing:-.015em;text-wrap:balance}
+blockquote::before{content:"“";display:block;font-size:4rem;line-height:.6;color:var(--leaf);margin-bottom:.6rem;font-weight:800}
+.founder-meta{display:grid;gap:.25rem;margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.founder-meta b{font-size:1.12rem}
+.founder-meta span{color:var(--muted);font-size:.95rem}
+.creds{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+.creds span{font-size:.82rem;font-weight:600;padding:.45rem .8rem;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin-top:clamp(2rem,4vw,3rem)}
+@media (max-width:880px){ .team{grid-template-columns:repeat(2,minmax(0,1fr))} }
+.tm{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:1.2rem 1.1rem;display:grid;gap:.6rem;transition:transform .45s var(--ease-out)}
+.tm:hover{transform:translateY(-4px)}
+.tm i{width:42px;height:42px;border-radius:13px;display:grid;place-items:center}
+.tm i svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tm b{font-size:.95rem;line-height:1.3}
+.tm span{font-size:.84rem;color:var(--muted)}
+.tm.mov i{background:#F7DDD0;color:#BC5D43} .tm.med i{background:#E6E1F5;color:#6A5BA6} .tm.nut i{background:#D5E7D8;color:#3F7A58} .tm.psi i{background:#D9E6F1;color:#4D7FA6}
+
+/* ---------- faq ---------- */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,5vw,4.5rem)}
+@media (max-width:880px){ .faq{grid-template-columns:1fr} }
+.faq .section-head{margin-bottom:0}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:1.2rem 0;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-weight:600;font-size:1.06rem;letter-spacing:-.01em;transition:color .2s}
+summary:hover{color:var(--leaf)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);background:linear-gradient(var(--leaf),var(--leaf)) center/12px 1.5px no-repeat,linear-gradient(var(--leaf),var(--leaf)) center/1.5px 12px no-repeat;transition:transform .4s var(--ease-out)}
+details[open] summary::after{transform:rotate(135deg)}
+.faq-body{overflow:hidden;color:var(--muted);max-width:62ch;height:0;transition:height .4s var(--ease-out)}
+.faq-body p{padding-bottom:1.3rem}
+
+/* ---------- contacto ---------- */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+@media (max-width:880px){ .contact .wrap{grid-template-columns:1fr} }
+.contact .section-head{margin-bottom:0}
+.expect{margin-top:1.8rem;display:grid;gap:.8rem}
+.expect h4{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--on-deep-muted);font-weight:600}
+.expect ul{display:grid;gap:.7rem}
+.expect li{display:grid;grid-template-columns:34px 1fr;gap:.8rem;align-items:start;font-size:.97rem;color:var(--on-deep-muted)}
+.expect li b{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.1);color:var(--leaf);display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.expect li strong{color:var(--on-deep)}
+.contact-direct{margin-top:1.6rem;font-size:.92rem;color:var(--on-deep-muted)}
+.form{background:#FBF8F3;color:#22302A;border-radius:28px;padding:clamp(1.4rem,3.2vw,2.2rem);box-shadow:var(--shadow);position:relative;
+  --fg:#22302A; --muted:#5F6D66; --bg:#FBF8F3; --surface:#F1F2EB; --line:#DCE1D7; --leaf:#3F7A58; --leaf-soft:#D5E7D8; --ok:#3F7A58; --bad:#B9553E}
+.form input[type=text],.form input[type=email],.form input[type=tel],.form input[type=number],.form select,.form textarea{background:#fff;border-color:#DCE1D7;color:#22302A}
+.form .stepk{display:flex;justify-content:space-between;align-items:center;margin-bottom:.6rem;font-size:.84rem;color:var(--muted)}
+.form .stepk b{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf)}
+.form .ind{display:flex;gap:.4rem;margin-bottom:1.3rem}
+.form .ind i{height:4px;flex:1;background:var(--line);border-radius:2px;overflow:hidden;position:relative}
+.form .ind i::after{content:"";position:absolute;inset:0;background:var(--leaf);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease-out)}
+.form .ind i.on::after{transform:scaleX(1)}
+.form .fields{display:grid;gap:1rem}
+.form .row2{display:grid;gap:1rem}
+@media (min-width:600px){ .form .row2{grid-template-columns:1fr 1fr} }
+.form .checks{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.form .checks label{display:flex;gap:.6rem;align-items:center;font-weight:500;font-size:.9rem;border:1.5px solid var(--line);border-radius:14px;padding:.7rem .8rem;cursor:pointer;transition:border-color .2s,background .2s}
+.form .checks label:hover{border-color:var(--leaf)}
+.form .checks label:has(input:checked){border-color:var(--leaf);background:var(--leaf-soft)}
+.form .checks input{width:16px;height:16px;accent-color:var(--leaf);margin:0}
+.form .actions{margin-top:1.3rem;display:flex;flex-wrap:wrap;gap:.8rem 1.2rem;align-items:center}
+.form .legal{margin-top:1rem;font-size:.78rem;color:var(--muted)} .form .legal a{color:inherit}
+.form .s2{display:none} .form.step2 .s1{display:none} .form.step2 .s2{display:block;animation:slide .4s var(--ease-out)}
+.form .done{display:none;padding:.4rem 0}
+.form.sent .s1,.form.sent .s2,.form.sent .ind,.form.sent .stepk{display:none} .form.sent .done{display:block;animation:fade-up .5s var(--ease-out)}
+.form .done .ok{width:56px;height:56px;border-radius:50%;background:var(--leaf-soft);display:grid;place-items:center;margin-bottom:1rem}
+.form .done .ok svg{width:28px;height:28px} .form .done .ok path{stroke:var(--leaf);stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:draw .8s var(--ease-out) .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.form .done p{color:var(--muted);margin-top:.5rem}
+
+/* ---------- Calendly ---------- */
+.cal{margin-top:1.2rem;border-radius:var(--r);padding:1.3rem 1.4rem;display:grid;gap:.7rem}
+.cal h4{font-size:1.05rem;margin:0}
+.cal p{font-size:.92rem;color:var(--on-deep-muted);margin:0}
+.cal .row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.cal-frame{margin-top:1rem;border-radius:18px;overflow:hidden;background:#FBF8F3;display:none;border:1px solid rgba(255,255,255,.2)}
+.cal-frame.on{display:block}
+.cal-frame iframe{width:100%;height:680px;border:0;display:block}
+.form .cal-done{margin-top:1.2rem;padding-top:1.1rem;border-top:1px solid var(--line);display:grid;gap:.6rem}
+.form .cal-done p{margin:0;font-size:.92rem}
+/* ---------- footer ---------- */
+footer{padding:3.2rem 0 2rem;font-size:.92rem;border-top:1px solid var(--line)}
+footer .cols{display:grid;gap:1.8rem}
+footer .cols p{max-width:40ch;color:var(--muted)}
+footer h5{font-weight:600;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 .8rem}
+footer ul{display:grid;gap:.5rem}
+footer a{text-decoration:none;color:var(--muted);transition:color .2s} footer a:hover{color:var(--leaf)}
+footer .bottom{margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;justify-content:space-between;font-size:.78rem;color:var(--muted)}
+@media (min-width:760px){ footer .cols{grid-template-columns:1.4fr 1fr 1fr} }
+.ph-note{outline:1px dashed var(--accent);outline-offset:3px}
+
+/* ---------- popup guía + botón flotante ---------- */
+.lm{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:16px;opacity:0;pointer-events:none;transition:opacity .3s}
+.lm.on{opacity:1;pointer-events:auto}
+.lm .back{position:absolute;inset:0;background:rgba(28,42,36,.6);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+.lm .card{position:relative;width:100%;max-width:540px;max-height:calc(100vh - 32px);overflow:auto;background:var(--bg);color:var(--fg);border-radius:28px;padding:1.9rem 1.7rem 1.6rem;transform:translateY(20px) scale(.98);transition:transform .4s var(--ease-out);box-shadow:0 40px 100px rgba(0,0,0,.35)}
+.lm.on .card{transform:none}
+.lm .x{position:absolute;top:14px;right:14px;width:38px;height:38px;border:1.5px solid var(--line);border-radius:50%;background:transparent;cursor:pointer;font-size:22px;line-height:1;transition:transform .3s var(--ease-out)}
+.lm .x:hover{transform:rotate(90deg)}
+.lm h3{max-width:22ch;font-size:clamp(1.4rem,3vw,1.8rem);margin-top:.6rem}
+.lm p.sec{margin-top:.6rem;font-size:.95rem;color:var(--muted)}
+.lm form{margin-top:1.1rem;display:grid;gap:.8rem}
+.lm .legal{font-size:.78rem;color:var(--muted)}
+.lm .done{display:none} .lm.sent .main{display:none} .lm.sent .done{display:block;animation:fade-up .5s var(--ease-out)}
+.lm .done p{color:var(--muted);margin-top:.5rem}
+.lm .done .btn{margin-top:1rem}
+.fab{position:fixed;left:18px;bottom:18px;z-index:90;display:none;align-items:center;gap:.6rem;background:#22302A;color:#FBF8F3;border:0;border-radius:999px;padding:.7rem 1.1rem .7rem .7rem;font-weight:600;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;box-shadow:0 12px 34px rgba(0,0,0,.28);transform:translateY(90px);opacity:0;transition:transform .45s var(--ease-out),opacity .3s}
+.fab.on{transform:none;opacity:1} .fab:hover{transform:translateY(-2px)}
+.fab i{width:26px;height:26px;border-radius:50%;background:var(--accent);display:grid;place-items:center}
+.fab i svg{width:13px;height:13px;stroke:var(--accent-fg);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media (min-width:1081px){ .fab{display:inline-flex} }
+
+/* ---------- cierre con foto ---------- */
+.close-cta .wrap{display:grid;gap:1.4rem;justify-items:start;max-width:820px}
+.close-cta h2{font-size:clamp(2rem,4.4vw,3.4rem)}
+.close-cta .lede{color:var(--on-deep-muted)}
+
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i id="prog"></i></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Moturi para empresas, inicio"><span class="logo" aria-hidden="true"></span>MOTURI<small>EMPRESAS</small></a>
+    <nav class="nav-links" id="navLinks" aria-label="Secciones">
+      <a href="#problema">El problema</a>
+      <a href="#solucion">La solución</a>
+      <a href="#beneficios">Qué ganás</a>
+      <a href="#como">Cómo lo hacemos</a>
+      <a href="#formatos">Formatos</a>
+      <a href="#equipo">Equipo</a>
+      <a class="switch" href="../personas/">¿Es para vos? →</a>
+    </nav>
+    <div class="right">
+      <button class="icon-btn" id="theme" type="button" aria-label="Cambiar entre modo claro y oscuro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" stroke="none"/></svg></button>
+      <a class="btn btn-primary" href="#contacto"><span class="l">Pedir el diagnóstico gratuito</span><span class="s">Diagnóstico gratuito</span></a>
+      <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menú"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+
+<!-- ============ HERO: el problema, en una frase ============ -->
+<section class="hero photo" id="hero">
+  <div class="bgimg" aria-hidden="true"><img src="../assets/fotos/bg/hero-empresas.jpg" alt="" width="1800" height="818" style="--pos:center 40%"></div>
+  <div class="veil"></div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">Bienestar corporativo · Buenos Aires</p>
+      <h1 id="h1">Tu equipo pierde días, foco y energía. <em>Y a la empresa le cuesta plata.</em></h1>
+      <p class="lede">Moturi es el programa de bienestar que tu equipo sí va a usar: <strong>actividad física, meditación, nutrición y psicología</strong>, dentro de la jornada laboral y medido con datos.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="#contacto"><span>Pedir el diagnóstico gratuito</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#problema"><span>Ver cuánto pierde mi empresa</span></a>
+      </div>
+      <p class="cta-note cta-row">Sin costo ni compromiso. ¿Preferís hablar ya? <a class="cal-link" data-where="hero" href="#contacto" style="color:var(--leaf)">Agendá una llamada de 30 minutos</a>.</p>
+      <div class="hero-facts">
+        <div class="fact"><b>4 ejes</b><span>un solo equipo</span></div>
+        <div class="fact"><b>8–12 semanas</b><span>dentro de la jornada</span></div>
+        <div class="fact"><b>1 informe</b><span>antes y después</span></div>
+      </div>
+    </div>
+    <aside class="hero-side glass" aria-label="Estimación rápida del costo del ausentismo">
+      <span class="k">Estimación rápida</span>
+      <p class="big" id="h-cost">$ 0<small>por año</small></p>
+      <p id="h-days">Es lo que pierde una empresa de <b>50 personas</b> solo en días no trabajados.</p>
+      <div class="mini"><label for="h-p">Personas en tu equipo <output id="h-o">50</output></label><input type="range" id="h-p" min="15" max="500" step="5" value="50"></div>
+      <p class="note" style="color:var(--on-deep-muted)">Con 5 días de ausencia por persona y un costo mensual de $ 1.200.000. <a href="#problema" style="color:var(--leaf)">Ajustá los números</a>.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ CONFIANZA ============ -->
+<div class="trust"><div class="wrap"><ul>
+  <li><svg viewBox="0 0 24 24"><path d="M12 3l2.5 2.2 3.3-.3.9 3.2 2.9 1.6-1.4 3 1.4 3-2.9 1.6-.9 3.2-3.3-.3L12 21l-2.5-2.2-3.3.3-.9-3.2-2.9-1.6 1.4-3-1.4-3 2.9-1.6.9-3.2 3.3.3z"/><path d="M8.5 12.5l2.3 2.3 4.7-4.8"/></svg>Diagnóstico gratuito y sin compromiso</li>
+  <li><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15 16.3c.6-.2 1.3-.3 2-.3 2.4 0 4 1.4 4 3.5"/></svg>Un profesional por cada eje</li>
+  <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>Todo dentro de la jornada laboral</li>
+  <li><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>Datos anónimos, agregados por área</li>
+</ul></div></div>
+
+<!-- ============ 1. EL PROBLEMA Y CUÁNTO CUESTA ============ -->
+<section id="problema" class="photo dim">
+  <div class="bgimg" aria-hidden="true"><img src="../assets/fotos/bg/problema.jpg" alt="" width="1800" height="1350" loading="lazy" style="--pos:center 30%"></div>
+  <div class="veil"></div>
+  <div class="wrap">
+    <div class="section-head rv hide">
+      <p class="eyebrow">El problema</p>
+      <h2><span class="clip"><span>Lo que no aparece en el balance,</span></span><span class="clip"><span><em>igual se paga.</em></span></span></h2>
+      <p class="lede">Ocho horas sentados, comida apurada, picos de estrés y cero acompañamiento. Así se van los días, el foco y la gente.</p>
+    </div>
+    <div class="pains rs hide">
+      <div class="pain glass"><i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></i><h3>Días que no se trabajan</h3><p>Enfermedad, licencias cortas, faltas. Cada día de ausencia se paga igual.</p></div>
+      <div class="pain glass"><i><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M10 20v-6h4v6"/></svg></i><h3>Gente que va, pero no rinde</h3><p>Dolor de espalda, cansancio, sueño corto. El presentismo cuesta más que el ausentismo.</p></div>
+      <div class="pain glass"><i><svg viewBox="0 0 24 24"><path d="M12 3v4M5.6 5.6l2.8 2.8M3 12h4M18.4 5.6l-2.8 2.8M21 12h-4M12 17v4M8 21h8"/><circle cx="12" cy="12" r="3"/></svg></i><h3>Estrés que se contagia</h3><p>Cierres, picos y clima tenso. La depresión y la ansiedad se llevan días laborales enteros.</p></div>
+      <div class="pain glass"><i><svg viewBox="0 0 24 24"><path d="M4 7h16v10H4z"/><path d="M8 7V5h8v2M4 12h16M10 15h4"/></svg></i><h3>Beneficios que nadie usa</h3><p>Gimnasio con descuento, charla anual. Los usa el que ya estaba bien. Y cuestan igual.</p></div>
+    </div>
+
+    <div class="stats rs hide" style="margin-top:1.2rem">
+      <div class="stat glass"><b>1 de <span data-count="3">3</span></b><p>adultos no alcanza el mínimo de actividad física recomendado.</p><small>Fuente: OMS</small></div>
+      <div class="stat glass"><b><span data-count="12">12</span> mil M</b><p>de días laborales se pierden por año en el mundo por depresión y ansiedad.</p><small>Fuente: OMS y OIT, 2022</small></div>
+      <div class="stat glass"><b><span data-count="66">66</span> días</b><p>tarda, en mediana, un hábito nuevo en volverse automático. Una charla no alcanza.</p><small>Fuente: Lally et al., 2010</small></div>
+    </div>
+
+    <div class="section-head rv hide" style="margin-top:clamp(2.6rem,6vw,4.4rem)">
+      <p class="eyebrow">Cuánto cuesta</p>
+      <h2><span class="clip"><span>Ponele un número</span></span><span class="clip"><span><em>a tu empresa.</em></span></span></h2>
+      <p class="lede">Mové los controles. Es una estimación con tus supuestos, no una promesa.</p>
+    </div>
+    <div class="cost rv hide" id="calc">
+      <div class="cost-in glass">
+        <div class="ctl"><div class="ctl-head"><label for="c-p">Personas en el equipo</label><output id="o-p">50</output></div><input type="range" id="c-p" min="15" max="500" step="5" value="50"></div>
+        <div class="ctl"><div class="ctl-head"><label for="c-d">Días de ausencia por persona y por año</label><output id="o-d">5</output></div><input type="range" id="c-d" min="1" max="15" step="0.5" value="5"><small>Usá el dato de tu empresa si lo tenés.</small></div>
+        <div class="ctl"><div class="ctl-head"><label for="c-c">Costo mensual promedio por persona ($)</label></div><input type="number" id="c-c" min="100000" step="50000" value="1200000" inputmode="numeric"><small>Salario bruto, con cargas sociales si las conocés.</small></div>
+        <div class="ctl"><div class="ctl-head"><label for="c-r">Reducción que te propondrías</label><output id="o-r">15%</output></div><input type="range" id="c-r" min="5" max="30" step="1" value="15"></div>
+      </div>
+      <div class="cost-out" aria-live="polite">
+        <div class="out-card"><span class="k">Costo anual estimado del ausentismo</span><b id="r-cost">$ 0</b><span id="r-days">0 jornadas de trabajo perdidas por año</span></div>
+        <div class="out-card hi"><span class="k">Lo que representaría reducirlo</span><b id="r-save">$ 0</b><span id="r-save-note">por año, con una reducción del 15%</span></div>
+        <p class="formula">Cómo lo calculamos: <code>personas × días × (costo mensual ÷ 21 días hábiles)</code>. No incluye presentismo, rotación ni horas de bajo rendimiento, que suelen pesar más.</p>
+        <a class="btn btn-primary" href="#contacto" style="justify-self:start"><span>Quiero la línea de base real de mi equipo</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+
+    <div class="compare rv hide" id="compare" style="margin-top:clamp(2.4rem,5vw,3.8rem)">
+      <div class="compare-scroll">
+        <table>
+          <caption>Por qué lo que tenés hoy no alcanza</caption>
+          <thead><tr><th scope="col"><span class="sr">Criterio</span></th><th scope="col">Gimnasio con descuento</th><th scope="col">Charla aislada</th><th scope="col" class="you">Programa Moturi</th></tr></thead>
+          <tbody>
+            <tr><td>Diagnóstico previo del equipo</td><td><span class="n">–</span></td><td><span class="n">–</span></td><td class="you"><span class="y">✓</span></td></tr>
+            <tr><td>Dentro de la jornada laboral</td><td><span class="n">–</span></td><td><span class="p">a veces</span></td><td class="you"><span class="y">✓</span></td></tr>
+            <tr><td>Acompañamiento durante semanas</td><td><span class="n">–</span></td><td><span class="n">–</span></td><td class="you"><span class="y">✓</span></td></tr>
+            <tr><td>Uso real por parte del equipo</td><td><span class="p">bajo</span></td><td><span class="p">1 vez</span></td><td class="you"><span class="y">✓</span></td></tr>
+            <tr><td>Informe de resultados para la dirección</td><td><span class="n">–</span></td><td><span class="n">–</span></td><td class="you"><span class="y">✓</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. LA SOLUCIÓN ============ -->
+<section id="solucion">
+  <div class="wrap">
+    <div class="section-head rv hide">
+      <p class="eyebrow">La solución</p>
+      <h2><span class="clip"><span>Un programa, cuatro ejes,</span></span><span class="clip"><span><em>dentro de la jornada.</em></span></span></h2>
+      <p class="lede">Moturi arma con RR. HH. un programa de 8 a 12 semanas y lo ejecuta con profesores, instructores, nutricionistas y psicólogos trabajando <strong>con el mismo grupo, al mismo tiempo</strong>.</p>
+    </div>
+    <div class="pillars rs hide">
+      <article class="pillar p-mov">
+        <figure><img src="../assets/fotos/elongando-escritorio.jpg" alt="Persona elongando los brazos sentada en su escritorio" loading="lazy" width="820" height="615"><span class="idx">EJE 1</span><span class="pillar-ico"><svg viewBox="0 0 24 24"><path d="M3 10v4M21 10v4M6 8v8M18 8v8M6 12h12"/></svg></span></figure>
+        <div class="body"><h3>Actividad física</h3><p>Movimiento que entra en la agenda real.</p><ul><li>Pausas activas de 10 a 15 minutos</li><li>Entrenamientos por nivel</li><li>Ergonomía en el puesto</li></ul></div>
+      </article>
+      <article class="pillar p-med">
+        <figure><img src="../assets/fotos/meditacion-oficina.jpg" alt="Grupo meditando sentado en una oficina" loading="lazy" width="820" height="615"><span class="idx">EJE 2</span><span class="pillar-ico"><svg viewBox="0 0 24 24"><path d="M12 3c2.5 2.8 2.5 6.2 0 9-2.5-2.8-2.5-6.2 0-9z"/><path d="M4 11c3.6-.4 6.3 1.2 8 4-3.6.4-6.3-1.2-8-4zM20 11c-3.6-.4-6.3 1.2-8 4 3.6.4 6.3-1.2 8-4zM12 15v6"/></svg></span></figure>
+        <div class="body"><h3>Meditación</h3><p>Diez minutos para bajar un cambio y volver con foco.</p><ul><li>Meditaciones guiadas de 10 minutos</li><li>Respiración para momentos de presión</li><li>Higiene del sueño</li></ul><p class="nota">Prácticas laicas. Participar es opcional.</p></div>
+      </article>
+      <article class="pillar p-nut">
+        <figure><img src="../assets/fotos/consulta-nutricional.jpg" alt="Profesional completando un plan semanal en una consulta" loading="lazy" width="820" height="615"><span class="idx">EJE 3</span><span class="pillar-ico"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19c3-4 6-7 10-10"/></svg></span></figure>
+        <div class="body"><h3>Nutrición</h3><p>Para gente que trabaja ocho horas y come apurada.</p><ul><li>Talleres en la jornada</li><li>Consultas individuales</li><li>Rediseño de viandas, kiosco y comedor</li></ul></div>
+      </article>
+      <article class="pillar p-psi">
+        <figure><img src="../assets/fotos/taller-grupo.jpg" alt="Grupo de personas atentas en un taller" loading="lazy" width="1100" height="500"><span class="idx">EJE 4</span><span class="pillar-ico"><svg viewBox="0 0 24 24"><path d="M9 4a3.5 3.5 0 0 0-3.4 4.3A3.5 3.5 0 0 0 5 15a3.5 3.5 0 0 0 4 3.5V4z"/><path d="M15 4a3.5 3.5 0 0 1 3.4 4.3A3.5 3.5 0 0 1 19 15a3.5 3.5 0 0 1-4 3.5V4zM9 18.5V21M15 18.5V21"/></svg></span></figure>
+        <div class="body"><h3>Psicología</h3><p>Gestionar el estrés y sostener el cambio cuando baja la motivación.</p><ul><li>Talleres de estrés y emociones</li><li>Espacios individuales confidenciales</li><li>Formación a líderes</li></ul></div>
+      </article>
+    </div>
+    <div class="chips rv hide"><span>Presencial, virtual o híbrido</span><span>Desde 15 personas</span><span>Hasta 150 por ciclo</span><span>En empresas grandes, un área piloto primero</span></div>
+  </div>
+</section>
+
+<!-- ============ 3. QUÉ GANA TU EMPRESA ============ -->
+<section id="beneficios" class="photo soft">
+  <div class="bgimg" aria-hidden="true"><img src="../assets/fotos/bg/beneficios-empresas.jpg" alt="" width="1800" height="1350" loading="lazy" style="--pos:center 55%"></div>
+  <div class="veil"></div>
+  <div class="wrap">
+    <div class="section-head rv hide">
+      <p class="eyebrow">Qué gana tu empresa</p>
+      <h2><span class="clip"><span>Resultados que se ven en el equipo</span></span><span class="clip"><span><em>y en los números.</em></span></span></h2>
+      <p class="lede">No prometemos porcentajes. Trabajamos sobre las causas y medimos el antes y el después, por área.</p>
+    </div>
+    <div class="benefits rs hide">
+      <div class="benefit glass"><i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></i><h3>Menos días perdidos</h3><p>Atacamos las causas del ausentismo: sedentarismo, dolor, estrés y mala alimentación.</p><div class="how"><b>Lo medimos con</b>Participación y días de ausencia, por área.</div></div>
+      <div class="benefit glass"><i><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 4 7-8"/><path d="M15 8h5v5"/></svg></i><h3>Más energía y foco</h3><p>Gente que llega mejor, rinde mejor y se trata mejor.</p><div class="how"><b>Lo medimos con</b>Estrés, foco y descanso percibidos, al inicio y al cierre.</div></div>
+      <div class="benefit glass"><i><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></i><h3>Hábitos que quedan</h3><p>Un hábito tarda 66 días en volverse automático. Por eso acompañamos 8 a 12 semanas, no una tarde.</p><div class="how"><b>Lo medimos con</b>Cambios de hábito y minutos de actividad semanal.</div></div>
+      <div class="benefit glass"><i><svg viewBox="0 0 24 24"><path d="M6 3h9l5 5v13H6z"/><path d="M14 3v6h6M9 13h6M9 17h6"/></svg></i><h3>Datos para la dirección</h3><p>Un informe que justifica la inversión y define el siguiente ciclo.</p><div class="how"><b>Lo entregamos como</b>Informe de cierre, anónimo y agregado por área.</div></div>
+    </div>
+    <div class="hero-actions rv hide" style="margin-top:2rem"><a class="btn btn-primary" href="#contacto"><span>Pedir el diagnóstico gratuito</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span class="cta-note">Sin costo ni compromiso</span></div>
+  </div>
+</section>
+
+<!-- ============ 4. CÓMO LO HACEMOS ============ -->
+<section id="como" class="band">
+  <div class="wrap">
+    <div class="section-head rv hide">
+      <p class="eyebrow">Cómo lo hacemos</p>
+      <h2><span class="clip"><span>Cuatro pasos, del diagnóstico</span></span><span class="clip"><span>al informe.</span></span></h2>
+      <p class="lede">Primero entendemos al equipo; recién después llega la propuesta. Así el programa se arma sobre lo que la gente dijo, no sobre un catálogo.</p>
+    </div>
+    <ol class="steps rs hide" id="steps">
+      <li class="step"><i></i><span class="dur">1 a 2 semanas <span class="tag accent">Gratis</span></span><h3>Diagnóstico</h3><p>Encuesta anónima, entrevista con RR. HH. y relevamiento del entorno.</p></li>
+      <li class="step"><i></i><span class="dur">1 semana</span><h3>Diseño</h3><p>Objetivos medibles, calendario y presupuesto. Recién acá llega la propuesta.</p></li>
+      <li class="step"><i></i><span class="dur">8 a 12 semanas</span><h3>Implementación</h3><p>Dentro de la jornada, con un referente directo para la empresa.</p></li>
+      <li class="step"><i></i><span class="dur">Al cierre</span><h3>Informe y continuidad</h3><p>Resultados antes y después, y plan para el siguiente ciclo.</p></li>
+    </ol>
+    <div class="two-col" style="margin-top:clamp(3rem,6vw,4.5rem)">
+      <div class="rv hide">
+        <p class="eyebrow">Qué medimos</p>
+        <h2 style="margin-top:1rem;font-size:clamp(1.6rem,3vw,2.3rem)"><span class="clip"><span>Un informe que podés</span></span><span class="clip"><span>llevar <em>a la dirección.</em></span></span></h2>
+        <ul class="metrics">
+          <li>Participación por actividad y por área</li>
+          <li>Cambios de hábito, al inicio y al cierre</li>
+          <li>Estrés, foco y descanso percibidos</li>
+          <li>Minutos de actividad física semanal</li>
+          <li>Satisfacción con el programa</li>
+          <li>Recomendaciones para el siguiente ciclo</li>
+        </ul>
+        <div class="conf"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>Encuestas anónimas y datos agregados por área, nunca por persona. Los espacios individuales son confidenciales.</span></div>
+      </div>
+      <div class="report rv hide" id="report" aria-label="Ejemplo ilustrativo del informe de cierre">
+        <div class="report-head"><b>Informe de cierre · Ciclo 1</b><span class="tag">Ejemplo ilustrativo</span></div>
+        <div class="kpis">
+          <div class="kpi"><span>Participación</span><b>78%</b></div>
+          <div class="kpi"><span>Estrés percibido</span><b class="up">−18%</b></div>
+          <div class="kpi"><span>Actividad semanal</span><b class="up">+95 min</b></div>
+          <div class="kpi"><span>Satisfacción</span><b>4,6 / 5</b></div>
+        </div>
+        <div class="chart">
+          <div class="t"><span>Participación semanal (personas)</span><span>Semanas 1 a 10</span></div>
+          <svg viewBox="0 0 360 150" role="img" aria-label="Gráfico de barras de ejemplo con participación semanal creciente">
+            <line class="grid" x1="30" y1="130" x2="360" y2="130"/><line class="grid" x1="30" y1="80" x2="360" y2="80" stroke-dasharray="3 4"/><line class="grid" x1="30" y1="30" x2="360" y2="30" stroke-dasharray="3 4"/>
+            <text x="0" y="134">0</text><text x="0" y="84">40</text><text x="0" y="34">80</text>
+            <rect class="cb" x="36" y="82.5" width="24" height="47.5" rx="3"/><rect class="cb" x="68" y="72.5" width="24" height="57.5" rx="3" style="transition-delay:.06s"/><rect class="cb" x="100" y="65" width="24" height="65" rx="3" style="transition-delay:.12s"/><rect class="cb" x="132" y="57.5" width="24" height="72.5" rx="3" style="transition-delay:.18s"/><rect class="cb" x="164" y="53.75" width="24" height="76.25" rx="3" style="transition-delay:.24s"/><rect class="cb" x="196" y="47.5" width="24" height="82.5" rx="3" style="transition-delay:.3s"/><rect class="cb" x="228" y="42.5" width="24" height="87.5" rx="3" style="transition-delay:.36s"/><rect class="cb" x="260" y="40" width="24" height="90" rx="3" style="transition-delay:.42s"/><rect class="cb" x="292" y="36.25" width="24" height="93.75" rx="3" style="transition-delay:.48s"/><rect class="cb" x="324" y="32.5" width="24" height="97.5" rx="3" style="transition-delay:.54s"/>
+            <text x="44" y="146">1</text><text x="332" y="146">10</text>
+          </svg>
+          <p class="note">Datos de ejemplo para mostrar el formato. Los resultados reales dependen de cada equipo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AUTODIAGNÓSTICO ============ -->
+<section id="auto">
+  <div class="wrap">
+    <div class="section-head rv hide">
+      <p class="eyebrow">Autodiagnóstico</p>
+      <h2><span class="clip"><span>¿Cómo está hoy el bienestar</span></span><span class="clip"><span>de tu equipo?</span></span></h2>
+      <p class="lede">Seis preguntas, dos minutos, sin dejar datos.</p>
+    </div>
+    <div class="tool rv hide" id="quiz">
+      <div class="tool-head"><h3 id="qeje">Actividad física</h3><div class="prog" id="qprog"><i></i><i></i><i></i><i></i><i></i><i></i><span id="qn">1 / 6</span></div></div>
+      <div class="qa" id="qbox"><p class="q" id="qt"></p><div class="opts" id="qopts"></div></div>
+      <div class="qa-nav" id="qnav"><button class="linkbtn" id="qback" type="button">← Anterior</button><span>Teclas <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd></span></div>
+      <div class="result" id="res">
+        <div class="result-grid">
+          <div class="bars" id="bars"></div>
+          <div class="reco"><span class="k" id="rfmt"></span><h4 id="rtitle"></h4><p id="rtext"></p><p class="note" id="rnote"></p><a class="btn btn-primary btn-sm" href="#contacto" id="rcta"><span>Pedir el diagnóstico gratuito</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+        <div class="mailrow">
+          <span class="note"><strong style="color:var(--fg)">¿Querés el resultado por email?</strong> Te lo mandamos con la explicación de cada eje. Nada más.</span>
+          <form id="resform" novalidate>
+            <input type="email" name="email" placeholder="tu@empresa.com" autocomplete="email" inputmode="email" aria-label="Tu email de trabajo">
+            <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off">
+            <button class="btn btn-ghost btn-sm" type="submit"><span>Enviarme el resultado</span></button>
+            <button class="linkbtn" id="qreset" type="button">Volver a empezar</button>
+          </form>
+          <span class="note" id="resmsg"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FORMATOS ============ -->
+<section id="formatos" class="band">
+  <div class="wrap">
+    <div class="section-head rv hide">
+      <p class="eyebrow">Formatos</p>
+      <h2><span class="clip"><span>Tres maneras de empezar.</span></span></h2>
+      <p class="lede">Todas incluyen diagnóstico, ejecución dentro de la jornada e informe. Cambia la profundidad y el tiempo.</p>
+    </div>
+    <div class="tiers rs hide">
+      <article class="tier">
+        <div class="k"><span class="tier-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/></svg></span>Para probar</div>
+        <h3>Piloto</h3>
+        <p class="big">4–6<small>semanas</small></p>
+        <p class="dur">Un área o una sede</p>
+        <ul><li>Diagnóstico del área</li><li>Los ejes que el diagnóstico marque como prioritarios</li><li>Informe de cierre</li></ul>
+        <p class="for"><b>Ideal si</b> necesitás resultados concretos antes de proponer algo más grande.</p>
+        <a class="btn btn-ghost btn-sm" href="#contacto" data-formato="Piloto"><span>Consultar por el piloto</span></a>
+      </article>
+      <article class="tier feat">
+        <div class="k"><span class="tier-ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.3 6.7 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></span>Recomendado<span class="tag green">Más elegido</span></div>
+        <h3>Programa integral</h3>
+        <p class="big">8–12<small>semanas</small></p>
+        <p class="dur">Hasta 150 personas por ciclo</p>
+        <ul><li>Diagnóstico completo con entrevistas</li><li>Los cuatro ejes en paralelo</li><li>Consultas individuales</li><li>Rediseño del entorno: viandas, comedor, puestos</li><li>Informe antes y después para la dirección</li></ul>
+        <p class="for"><b>Ideal si</b> querés cambiar hábitos en serio y mostrar datos al cierre.</p>
+        <a class="btn btn-primary btn-sm" href="#contacto" data-formato="Programa integral"><span>Pedir propuesta</span></a>
+      </article>
+      <article class="tier">
+        <div class="k"><span class="tier-ico"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></span>Para sostener</div>
+        <h3>Alianza anual</h3>
+        <p class="big">12<small>meses</small></p>
+        <p class="dur">Ciclos continuos</p>
+        <ul><li>Tres o cuatro ciclos por año</li><li>Beneficio individual permanente</li><li>Medición comparable ciclo a ciclo</li></ul>
+        <p class="for"><b>Ideal si</b> el bienestar es parte de tu propuesta de valor al empleado.</p>
+        <a class="btn btn-ghost btn-sm" href="#contacto" data-formato="Alianza anual"><span>Hablar de una alianza</span></a>
+      </article>
+    </div>
+    <div class="pricing-note rv hide"><p><strong>Cómo se cotiza:</strong> por ciclo o abono mensual, con factura. La propuesta llega después del diagnóstico, con el alcance definido.</p></div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+
+<!-- ============ EQUIPO ============ -->
+<section id="equipo">
+  <div class="wrap">
+    <div class="founder">
+      <figure class="portrait rv hide"><img src="../assets/fotos/juan-faure-santamarina.jpg" alt="Juan Faure Santamarina, fundador de Moturi" loading="lazy" width="760" height="950"><span class="badge" aria-hidden="true"><span class="logo"></span></span></figure>
+      <div class="rv hide">
+        <p class="eyebrow">Quién está detrás</p>
+        <blockquote style="margin-top:1.2rem">El bienestar no es un destino: es un camino que se construye día a día, con pequeños hábitos que generan grandes transformaciones.</blockquote>
+        <div class="founder-meta"><b>Juan Faure Santamarina</b><span>Fundador de Moturi</span></div>
+        <div class="creds"><span>Lic. en Actividad Física y Deporte · USAL</span><span>Gestión comercial</span><span>Administración de empresas</span></div>
+      </div>
+    </div>
+    <div class="team rs hide">
+      <div class="tm mov"><i><svg viewBox="0 0 24 24"><path d="M3 10v4M21 10v4M6 8v8M18 8v8M6 12h12"/></svg></i><b>Profesores de educación física</b><span>Pausas activas, entrenamientos, ergonomía.</span></div>
+      <div class="tm med"><i><svg viewBox="0 0 24 24"><path d="M12 3c2.5 2.8 2.5 6.2 0 9-2.5-2.8-2.5-6.2 0-9z"/><path d="M4 11c3.6-.4 6.3 1.2 8 4-3.6.4-6.3-1.2-8-4zM20 11c-3.6-.4-6.3 1.2-8 4 3.6.4 6.3-1.2 8-4zM12 15v6"/></svg></i><b>Instructores de meditación</b><span>Meditaciones guiadas, respiración, atención.</span></div>
+      <div class="tm nut"><i><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19c3-4 6-7 10-10"/></svg></i><b>Nutricionistas</b><span>Talleres, consultas, viandas y comedor.</span></div>
+      <div class="tm psi"><i><svg viewBox="0 0 24 24"><path d="M9 4a3.5 3.5 0 0 0-3.4 4.3A3.5 3.5 0 0 0 5 15a3.5 3.5 0 0 0 4 3.5V4z"/><path d="M15 4a3.5 3.5 0 0 1 3.4 4.3A3.5 3.5 0 0 1 19 15a3.5 3.5 0 0 1-4 3.5V4zM9 18.5V21M15 18.5V21"/></svg></i><b>Psicólogos</b><span>Estrés, espacios confidenciales, líderes.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLIENTES Y TESTIMONIOS: oculto hasta tener casos reales (quitar "hidden") ============ -->
+<section id="clientes" hidden>
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Empresas que ya lo hicieron</p><h2>Lo que dicen los equipos de RR. HH.</h2></div>
+    <blockquote class="ph-note">“Testimonio real de una persona de RR. HH.: qué cambió en el equipo y qué pudo mostrarle a la dirección.”</blockquote>
+    <p class="note ph-note" style="margin-top:1rem">Nombre Apellido · Cargo, Empresa · logos de clientes</p>
+  </div>
+</section>
+
+<!-- ============ PREGUNTAS FRECUENTES ============ -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap faq">
+    <div class="section-head rv hide">
+      <p class="eyebrow">Preguntas frecuentes</p>
+      <h2><span class="clip"><span>Lo que RR. HH. pregunta</span></span><span class="clip"><span>antes de empezar.</span></span></h2>
+    </div>
+    <div class="rs hide" id="faqlist">
+      <details><summary>¿Desde qué tamaño de empresa trabajan?</summary><div class="faq-body"><p>Desde equipos de 15 personas. En empresas grandes arrancamos con un área o una sede piloto, medimos, y después se escala.</p></div></details>
+      <details><summary>¿Funciona si el equipo es remoto o híbrido?</summary><div class="faq-body"><p>Sí. Las pausas activas, las meditaciones guiadas y los talleres funcionan bien por videollamada; lo físico (comedor, ergonomía) se adapta a cada caso.</p></div></details>
+      <details><summary>¿Cuánto tiempo de la jornada ocupa?</summary><div class="faq-body"><p>Pausas de 10 a 15 minutos, meditaciones de 10 y talleres cortos. El calendario se diseña con RR. HH. para no chocar con picos ni cierres.</p></div></details>
+      <details><summary>¿Qué pasa con la confidencialidad?</summary><div class="faq-body"><p>Encuestas anónimas y resultados agregados por área, nunca por persona. Los espacios individuales con psicología y nutrición son confidenciales.</p></div></details>
+      <details><summary>¿Qué incluye el diagnóstico gratuito?</summary><div class="faq-body"><p>Encuesta anónima al equipo, entrevista con RR. HH. y liderazgo, y relevamiento del entorno. Dura 1 a 2 semanas, sin costo ni compromiso.</p></div></details>
+      <details><summary>¿Cómo se paga?</summary><div class="faq-body"><p>Por ciclo o por abono mensual, con factura. El presupuesto llega con la propuesta, después del diagnóstico.</p></div></details>
+      <details><summary>¿La meditación tiene componente religioso?</summary><div class="faq-body"><p>No. Son prácticas laicas de respiración y atención, y participar es siempre opcional.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section id="contacto" class="photo contact soft">
+  <div class="bgimg" aria-hidden="true"><img src="../assets/fotos/bg/contacto.jpg" alt="" width="1800" height="1350" loading="lazy" style="--pos:center 30%"></div>
+  <div class="veil"></div>
+  <div class="wrap">
+    <div class="rv hide">
+      <div class="section-head">
+        <p class="eyebrow">Empezar</p>
+        <h2><span class="clip"><span>Pedí el diagnóstico</span></span><span class="clip"><span><em>gratuito.</em></span></span></h2>
+        <p class="lede">Te escribimos para coordinar la entrevista con RR. HH. Sin costo ni compromiso.</p>
+      </div>
+      <div class="expect">
+        <h4>Qué pasa después</h4>
+        <ul>
+          <li><b>1</b><span><strong>Una charla de 30 minutos</strong> para entender tu equipo.</span></li>
+          <li><b>2</b><span><strong>Diagnóstico</strong>: encuesta anónima, entrevista y relevamiento, en 1 a 2 semanas.</span></li>
+          <li><b>3</b><span><strong>Propuesta</strong> con objetivos, calendario y presupuesto.</span></li>
+        </ul>
+      </div>
+      <div class="cal glass">
+        <h4>¿Preferís agendar directo?</h4>
+        <p>Elegí un horario para una llamada de 30 minutos con Juan. Sin formulario, sin vueltas.</p>
+        <div class="row"><a class="btn btn-primary btn-sm cal-link" data-where="contacto" href="#contacto"><span>Agendar una llamada de 30 min</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="btn btn-ghost btn-sm" type="button" id="cal-open"><span>Ver los horarios acá</span></button></div>
+        <div class="cal-frame" id="cal-frame"></div>
+      </div>
+      <p class="contact-direct">¿Preferís escribir? <a class="ph-note mail-link" href="#contacto">[email de contacto por definir]</a></p>
+    </div>
+    <form class="form rv hide" id="lead" novalidate>
+      <div class="stepk"><b id="stepk">Paso 1 de 2</b><span id="stepn">Solo 3 datos</span></div>
+      <div class="ind"><i class="on"></i><i id="ind2"></i></div>
+      <div class="s1">
+        <div class="fields">
+          <label class="f">Nombre y apellido<input type="text" name="nombre" autocomplete="name" required><span class="err-msg">Completá tu nombre</span></label>
+          <label class="f">Email de trabajo<input type="email" name="email" autocomplete="email" inputmode="email" required><span class="err-msg">Revisá el email</span></label>
+          <label class="f">Empresa<input type="text" name="empresa" autocomplete="organization" required><span class="err-msg">¿En qué empresa trabajás?</span></label>
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="actions"><button class="btn btn-primary" type="button" id="next"><span>Continuar</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><span class="cta-note">Sin costo ni compromiso</span></div>
+      </div>
+      <div class="s2">
+        <div class="fields">
+          <div class="row2">
+            <label class="f">Tamaño del equipo<select name="tamano"><option value="">Elegí una opción</option><option>15 a 50 personas</option><option>51 a 150 personas</option><option>151 a 500 personas</option><option>Más de 500 personas</option></select></label>
+            <label class="f">Formato que te interesa<select name="formato" id="f-formato"><option value="">No sé todavía</option><option>Piloto</option><option>Programa integral</option><option>Alianza anual</option></select></label>
+          </div>
+          <div><p class="eyebrow" style="margin-bottom:.6rem;font-size:.7rem">Qué te interesa</p>
+            <div class="checks">
+              <label><input type="checkbox" name="interes" value="Actividad física">Actividad física</label>
+              <label><input type="checkbox" name="interes" value="Meditación">Meditación</label>
+              <label><input type="checkbox" name="interes" value="Nutrición">Nutrición</label>
+              <label><input type="checkbox" name="interes" value="Psicología">Psicología</label>
+            </div>
+          </div>
+          <div class="row2">
+            <label class="f">Teléfono <small>(opcional)</small><input type="tel" name="telefono" autocomplete="tel" inputmode="tel"></label>
+            <label class="f">Contexto <small>(opcional)</small><input type="text" name="contexto" placeholder="Qué tienen hoy, qué quieren resolver"></label>
+          </div>
+          <input type="hidden" name="autodiag" id="autodiag">
+        </div>
+        <div class="actions"><button class="btn btn-primary" type="submit" id="send"><span>Pedir el diagnóstico gratuito</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="linkbtn" type="button" id="prev">← Volver</button></div>
+        <p class="legal">Al enviar aceptás la <a href="../privacidad.html" target="_blank" rel="noopener">política de privacidad</a>. Usamos tus datos solo para contactarte por este pedido.</p>
+      </div>
+      <div class="done">
+        <div class="ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h3>Listo, recibimos tu pedido.</h3>
+        <p>Te escribimos a <b id="done-mail"></b> para coordinar la primera charla.</p>
+        <div class="cal-done"><p><strong>¿Querés adelantar?</strong> Elegí ahora el horario de la llamada de 30 minutos.</p><p><a class="btn btn-primary btn-sm cal-link" data-where="gracias" href="#contacto"><span>Agendar la llamada</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></div>
+        <p style="margin-top:1rem"><button class="btn btn-ghost btn-sm" type="button" id="done-guide"><span>Descargar la guía para la dirección</span></button></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="#inicio" style="font-size:1.1rem"><span class="logo" aria-hidden="true" style="width:28px"></span>MOTURI</a>
+        <p style="margin-top:.8rem">Programas de bienestar integral en cuatro ejes: actividad física, meditación, nutrición y psicología. Buenos Aires, Argentina.</p>
+        <p style="margin-top:.6rem"><a class="ph-note mail-link" href="#contacto">[email de contacto por definir]</a></p>
+      </div>
+      <div><h5>Empresas</h5><ul><li><a href="#problema">El problema</a></li><li><a href="#solucion">La solución</a></li><li><a href="#beneficios">Qué ganás</a></li><li><a href="#como">Cómo lo hacemos</a></li><li><a href="#formatos">Formatos</a></li><li><a href="#faq">Preguntas frecuentes</a></li></ul></div>
+      <div><h5>Más</h5><ul><li><a href="#contacto">Pedir el diagnóstico gratuito</a></li><li><a class="cal-link" data-where="footer" href="#contacto">Agendar una llamada de 30 min</a></li><li><a href="#" class="open-guide">Descargar la guía para RR. HH.</a></li><li><a href="../personas/">Moturi para personas</a></li><li><a href="../?elegir">Volver a la portada</a></li><li><a href="../privacidad.html">Política de privacidad</a></li></ul></div>
+    </div>
+    <div class="bottom"><span>© 2026 Moturi · Buenos Aires</span><span>Fuentes: OMS; OMS y OIT (2022); Lally et al. (2010), <i>European Journal of Social Psychology</i>.</span></div>
+  </div>
+</footer>
+
+<!-- Barra fija en celular -->
+<div class="sticky-cta" id="stick"><a class="btn btn-primary" href="#contacto"><span>Pedir el diagnóstico gratuito</span></a><button class="g" id="stick-guide" type="button" aria-label="Descargar la guía"><svg viewBox="0 0 24 24"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></button></div>
+
+<!-- ============ POPUP: guía descargable ============ -->
+<div class="lm" id="lm" aria-hidden="true">
+  <div class="back" id="lmback"></div>
+  <div class="card" role="dialog" aria-modal="true" aria-labelledby="lmtitle">
+    <button class="x" id="lmx" type="button" aria-label="Cerrar">×</button>
+    <div class="main">
+      <p class="eyebrow">Guía gratuita para RR. HH. · PDF, 8 páginas</p>
+      <h3 id="lmtitle">Cómo presentarle un programa de bienestar a la dirección.</h3>
+      <p class="sec">Datos con fuente, el cálculo del ausentismo, las objeciones que te van a poner y un modelo de propuesta interna.</p>
+      <form id="lmform" novalidate>
+        <label class="f">Nombre<input type="text" name="nombre" autocomplete="given-name"><span class="err-msg">Completá tu nombre</span></label>
+        <label class="f">Email de trabajo<input type="email" name="email" autocomplete="email" inputmode="email"><span class="err-msg">Revisá el email</span></label>
+        <label class="f">Empresa <small>(opcional)</small><input type="text" name="empresa" autocomplete="organization"></label>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off">
+        <button class="btn btn-primary" type="submit" id="lmsend"><span>Descargar la guía</span><svg viewBox="0 0 24 24"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></button>
+        <p class="legal">Sin spam. Al descargar aceptás la <a href="../privacidad.html" target="_blank" rel="noopener">política de privacidad</a>.</p>
+      </form>
+    </div>
+    <div class="done">
+      <p class="eyebrow">Listo</p>
+      <h3>La guía se está descargando.</h3>
+      <p>Si no empezó, tocá el botón. Y cuando quieras dar el siguiente paso, el diagnóstico es gratuito.</p>
+      <a class="btn btn-ghost btn-sm" id="lmdl" href="#" download><span>Descargar de nuevo</span></a>
+      <p style="margin-top:1rem"><a class="linkbtn" href="#contacto" id="lm-cta">Pedir el diagnóstico gratuito →</a></p>
+    </div>
+  </div>
+</div>
+<button class="fab" id="fab" type="button"><i><svg viewBox="0 0 24 24"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></i>Guía gratis para RR. HH.</button>
+
+<script>
+/* =====================================================================
+   CONFIGURACIÓN — empresas (lo único que hay que tocar al publicar)
+   ===================================================================== */
+const CONFIG = {
+  leadsUrl: '',          // URL del Apps Script (ver LEADS-SETUP.md). Vacío = los leads quedan en cola en el navegador.
+  pdf: '../assets/moturi-guia-direccion.pdf',
+  calendly: 'https://calendly.com/proyectomoturi/30min', // agenda de llamadas de 30 minutos
+  email: '',             // Email de contacto real. Vacío = se muestra el placeholder.
+  segment: 'empresa',
+  guideDelayMs: 30000,
+  spy: ['problema', 'solucion', 'beneficios', 'como', 'formatos', 'equipo'],
+  ticker: ['Actividad física', 'Meditación', 'Nutrición', 'Psicología', 'Dentro de la jornada', 'Medido con datos', 'Diagnóstico gratuito'],
+  required: ['nombre', 'email', 'empresa'],
+  collect: form => ({ source: 'diagnostico', nombre: form.nombre.value.trim(), email: form.email.value.trim(), empresa: form.empresa.value.trim(), tamano: form.tamano.value, formato: form.formato.value, telefono: form.telefono.value.trim(), interes: [...form.querySelectorAll('input[name=interes]:checked')].map(i => i.value).join(', '), contexto: [form.formato.value && ('Formato: ' + form.formato.value), form.contexto.value.trim()].filter(Boolean).join(' | '), autodiag: form.autodiag.value }),
+};
+const QUIZ = {
+  ejes: ['Actividad física', 'Meditación', 'Nutrición', 'Psicología'],
+  colors: ['#BC5D43', '#6A5BA6', '#3F7A58', '#4D7FA6'],
+  qs: [
+    { k: 'Actividad física', t: '¿Cuánto se mueve tu equipo durante la jornada?', o: ['Casi nada: la mayoría pasa el día sentada.', 'Algunos se mueven, pero por su cuenta.', 'Hay pausas activas o entrenamientos organizados.'] },
+    { k: 'Meditación', t: '¿Qué pasa en los momentos de presión, como cierres o picos de trabajo?', o: ['Se aguanta como se puede.', 'Hay recursos informales, pero ningún espacio claro.', 'Hay prácticas o espacios para bajar el estrés.'] },
+    { k: 'Nutrición', t: '¿Qué se come en la oficina un día típico?', o: ['Lo que hay: delivery, kiosco, facturas.', 'Hay opciones saludables, pero pocos las eligen.', 'Hay comedor o viandas pensadas, y alguien las revisa.'] },
+    { k: 'Psicología', t: 'Si alguien del equipo está mal, ¿tiene con quién hablarlo?', o: ['No hay un espacio para eso.', 'Con su jefe o con RR. HH., de manera informal.', 'Hay un espacio profesional y confidencial.'] },
+    { k: 'Beneficios actuales', t: '¿Qué beneficios de bienestar tiene hoy la empresa?', o: ['Ninguno.', 'Beneficios sueltos: gimnasio con descuento, alguna charla.', 'Un programa con continuidad.'] },
+    { k: 'Medición', t: '¿Miden algo del bienestar del equipo?', o: ['No.', 'Una encuesta de clima, cada tanto.', 'Sí, con indicadores que se siguen en el tiempo.'] },
+  ],
+  result(a) {
+    const E = this.ejes, s = a.slice(0, 4), ben = a[4], med = a[5];
+    const unc = E.filter((_, i) => s[i] === 0), par = E.filter((_, i) => s[i] === 1);
+    const lista = x => x.length > 1 ? x.slice(0, -1).join(', ') + ' y ' + x[x.length - 1] : (x[0] || '');
+    let title, text, fmt;
+    if (unc.length === 0 && ben === 2 && med === 2) { fmt = 'Alianza anual'; title = 'Tienen base: lo que falta es continuidad.'; text = 'Los cuatro ejes tienen algo y ya miden. Lo que tiene sentido es encadenar ciclos con medición comparable, para que lo que funciona no dependa de una persona ni de un presupuesto puntual.'; }
+    else if (unc.length >= 2) { fmt = 'Programa integral'; title = `Hay ${unc.length} ejes sin cubrir: conviene trabajarlos juntos.`; text = `${lista(unc)} no tienen nada hoy. Cuando varios ejes están descubiertos, atacar uno solo no mueve la aguja: el programa integral los trabaja a la vez y mide el antes y el después.`; }
+    else { fmt = 'Piloto'; title = 'Tiene sentido empezar con un piloto.'; const parts = []; if (unc.length) parts.push(lista(unc) + ' está descubierto'); if (par.length) parts.push(lista(par) + (par.length > 1 ? ' están a medias' : ' está a medias')); text = `${parts.length ? parts.join(' y ') + '.' : 'La base es razonable.'} Un piloto de 4 a 6 semanas en un área permite probar sobre los ejes más flojos y medir antes de escalar.`; }
+    const note = (med < 2 ? 'Como hoy no hay indicadores que se sigan en el tiempo, el diagnóstico gratuito arranca por ahí: una línea de base para comparar.' : 'El diagnóstico toma los indicadores que ya tienen y suma los que faltan.') + ' Es una orientación, no un diagnóstico.';
+    const summary = `Autodiagnóstico: ${E.map((e, i) => e + ' ' + ['descubierto', 'parcial', 'cubierto'][s[i]]).join(' · ')} · Beneficios: ${['ninguno', 'sueltos', 'programa'][ben]} · Medición: ${['no', 'clima', 'indicadores'][med]} · Sugerido: ${fmt}`;
+    return { bars: s, tag: 'Formato sugerido: ' + fmt, title, text, note, summary, formato: fmt };
+  },
+};
+
+/* =====================================================================
+   MOTURI — comportamiento compartido (empresas y personas)
+   Cada página define CONFIG y QUIZ antes de este bloque.
+   ===================================================================== */
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const LS = { get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+const utm = (() => { const p = new URLSearchParams(location.search); const o = {}; ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(k => { if (p.get(k)) o[k] = p.get(k); }); return o; })();
+const sid = (() => { try { let s = sessionStorage.getItem('moturi_sid'); if (!s) { s = Math.random().toString(36).slice(2, 10); sessionStorage.setItem('moturi_sid', s); } return s; } catch (e) { return 'na'; } })();
+const fmtN = n => Math.round(n).toLocaleString('es-AR');
+const validEmail = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+function markErr(input, bad) { input.classList.toggle('err', bad); const m = input.parentElement.querySelector('.err-msg'); if (m) m.classList.toggle('on', bad); return bad; }
+
+/* ---------- segmento recordado (portada) ---------- */
+try { localStorage.setItem('moturi_seg', CONFIG.segment); } catch (e) {}
+
+/* ---------- tema ---------- */
+(function () {
+  const saved = LS.get('moturi_theme'); if (saved) document.documentElement.dataset.theme = saved;
+  const b = $('#theme'); if (!b) return;
+  b.addEventListener('click', () => { const cur = document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); const next = cur === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = next; LS.set('moturi_theme', next); track('theme', { detail: next }); });
+})();
+
+/* ---------- nav: progreso, sección activa, menú, barra fija, paralaje de fondos ---------- */
+const nav = $('#nav'), prog = $('#prog'), stick = $('#stick'), toggle = $('#navToggle');
+const spy = (CONFIG.spy || []);
+const bgs = $$('.photo .bgimg img');
+let ticking = false;
+function onScroll() {
+  if (ticking) return; ticking = true;
+  requestAnimationFrame(() => {
+    try {
+      const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+      nav.classList.toggle('scrolled', y > 24);
+      if (prog) prog.style.transform = `scaleX(${h > 0 ? Math.min(1, y / h) : 0})`;
+      let cur = ''; for (const id of spy) { const el = document.getElementById(id); if (el && el.getBoundingClientRect().top <= 130) cur = id; }
+      $$('#navLinks a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + cur));
+      const heroB = $('#hero').getBoundingClientRect().bottom, c = $('#contacto').getBoundingClientRect();
+      if (stick) stick.classList.toggle('show', heroB < 0 && c.top > innerHeight * 0.6 && !(($('#lm') || {}).classList || { contains: () => false }).contains('on'));
+      if (!reduced && innerWidth > 880) bgs.forEach(img => { const r = img.parentElement.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; const p = (r.top + r.height / 2 - innerHeight / 2) / innerHeight; img.style.setProperty('--py', (p * -28) + 'px'); });
+    } finally { ticking = false; }
+  });
+}
+addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll);
+if (toggle) { toggle.addEventListener('click', () => { const o = nav.classList.toggle('open'); toggle.setAttribute('aria-expanded', o); }); $$('#navLinks a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); })); }
+if (CONFIG.email) $$('.mail-link').forEach(a => { a.href = 'mailto:' + CONFIG.email; a.textContent = CONFIG.email; a.classList.remove('ph-note'); });
+
+/* ---------- Calendly: enlaces y calendario incrustado (se carga solo al tocar) ---------- */
+(function () {
+  if (!CONFIG.calendly) return;
+  $$('.cal-link').forEach(a => { a.href = CONFIG.calendly; a.target = '_blank'; a.rel = 'noopener'; a.addEventListener('click', () => track('calendly_click', { detail: a.dataset.where || '' })); });
+  const btn = $('#cal-open'), frame = $('#cal-frame'); if (!btn || !frame) return;
+  btn.addEventListener('click', () => {
+    if (!frame.querySelector('iframe')) { const f = document.createElement('iframe'); f.src = CONFIG.calendly + '?hide_gdpr_banner=1&background_color=fbf8f3&text_color=22302a&primary_color=e8977d'; f.title = 'Agendar una llamada con Moturi'; f.loading = 'lazy'; frame.appendChild(f); }
+    const on = frame.classList.toggle('on'); btn.firstElementChild.textContent = on ? 'Ocultar el calendario' : 'Ver los horarios acá'; if (on) { track('calendly_embed'); frame.scrollIntoView({ block: 'nearest', behavior: reduced ? 'auto' : 'smooth' }); }
+  });
+})();
+
+/* ---------- reveals, titular palabra por palabra, conteos ---------- */
+(function () {
+  const h1 = $('#h1');
+  if (h1) {
+    const wrap = node => { [...node.childNodes].forEach(n => { if (n.nodeType === 3) { const f = document.createDocumentFragment(); n.textContent.split(/(\s+)/).forEach(t => { if (!t) return; if (/^\s+$/.test(t)) f.appendChild(document.createTextNode(t)); else { const w = document.createElement('span'); w.className = 'w'; const i = document.createElement('span'); i.textContent = t; w.appendChild(i); f.appendChild(w); } }); n.replaceWith(f); } else wrap(n); }); };
+    wrap(h1); $$('#h1 .w > span').forEach((s, i) => s.style.animationDelay = (0.08 + i * 0.05) + 's');
+  }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; e.target.classList.remove('hide'); e.target.classList.add('in'); io.unobserve(e.target); if (e.target.classList.contains('stats')) { countUp(e.target); $$('.stat', e.target).forEach(s => s.classList.add('in')); } }), { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  $$('.rv, .rs').forEach(el => io.observe(el));
+  function countUp(scope) { $$('[data-count]', scope).forEach(el => { if (el.dataset.done) return; el.dataset.done = 1; const end = +el.dataset.count, t0 = performance.now(), dur = reduced ? 0 : 1400; const tick = now => { const p = dur ? Math.min(1, (now - t0) / dur) : 1, e = 1 - Math.pow(1 - p, 3); el.textContent = fmtN(end * e); if (p < 1) requestAnimationFrame(tick); else el.textContent = fmtN(end); }; requestAnimationFrame(tick); }); }
+})();
+
+/* ---------- ticker ---------- */
+(function () { const t = $('#ticker'); if (!t) return; const items = CONFIG.ticker || []; const html = items.map(x => `<span>${x}</span>`).join(''); t.innerHTML = html + html + html + html; })();
+
+/* =====================================================================
+   LEADS Y EVENTOS → planilla (Apps Script). Ver LEADS-SETUP.md
+   ===================================================================== */
+async function post(payload) {
+  payload = Object.assign({ segment: CONFIG.segment, page: location.pathname, ref: document.referrer || '', sid, ts: new Date().toISOString() }, utm, payload);
+  if (!CONFIG.leadsUrl) { if (payload.type === 'lead') { const q = LS.get('moturi_leads_q') || []; q.push(payload); LS.set('moturi_leads_q', q.slice(-30)); } return false; }
+  const body = JSON.stringify(payload);
+  try { const r = await fetch(CONFIG.leadsUrl, { method: 'POST', body, keepalive: true }); return r.ok; }
+  catch (e) { try { await fetch(CONFIG.leadsUrl, { method: 'POST', mode: 'no-cors', body, keepalive: true }); return true; } catch (_) { return false; } }
+}
+function sendLead(data) { return Promise.race([post(Object.assign({ type: 'lead' }, data)), new Promise(r => setTimeout(() => r(false), 4000))]); }
+function track(name, extra) { try { post(Object.assign({ type: 'event', name }, extra || {})); } catch (e) {} }
+(async () => { if (!CONFIG.leadsUrl) return; const q = LS.get('moturi_leads_q') || []; if (!q.length) return; LS.set('moturi_leads_q', []); for (const d of q) await post(d); })();
+track('page_view');
+
+/* =====================================================================
+   AUTODIAGNÓSTICO (motor genérico; las preguntas y el resultado vienen de QUIZ)
+   ===================================================================== */
+const quiz = { i: 0, a: [], busy: false, summary: '' };
+function renderQ() {
+  const q = QUIZ.qs[quiz.i];
+  $('#qeje').textContent = q.k; $('#qn').textContent = `${quiz.i + 1} / ${QUIZ.qs.length}`;
+  $$('#qprog i').forEach((b, j) => b.classList.toggle('done', j < quiz.i));
+  const box = $('#qbox'); box.classList.remove('slide-in'); void box.offsetWidth; box.classList.add('slide-in');
+  $('#qt').textContent = q.t;
+  $('#qopts').innerHTML = q.o.map((o, j) => `<button type="button" class="opt ${quiz.a[quiz.i] === j ? 'sel' : ''}" data-v="${j}">${o}</button>`).join('');
+  $$('#qopts .opt').forEach(b => b.addEventListener('click', () => pick(+b.dataset.v)));
+  $('#qback').style.visibility = quiz.i === 0 ? 'hidden' : 'visible';
+}
+function pick(v) {
+  if (quiz.busy) return; quiz.busy = true; quiz.a[quiz.i] = v;
+  $$('#qopts .opt').forEach(x => x.classList.toggle('sel', +x.dataset.v === v));
+  setTimeout(() => { quiz.busy = false; if (quiz.i < QUIZ.qs.length - 1) { quiz.i++; renderQ(); } else showRes(); }, reduced ? 0 : 260);
+}
+function isInView(el) { const r = el.getBoundingClientRect(); return r.top < innerHeight * 0.85 && r.bottom > innerHeight * 0.15; }
+document.addEventListener('keydown', e => { if (['1', '2', '3'].includes(e.key) && !$('#res').classList.contains('on') && isInView($('#quiz')) && !/input|textarea|select/i.test(document.activeElement.tagName)) pick(+e.key - 1); });
+$('#qback').addEventListener('click', () => { if (quiz.i > 0) { quiz.i--; renderQ(); } });
+$('#qreset').addEventListener('click', () => { quiz.i = 0; quiz.a = []; $('#res').classList.remove('on'); $('#qbox').style.display = ''; $('#qnav').style.display = ''; renderQ(); });
+function showRes() {
+  $$('#qprog i').forEach(b => b.classList.add('done')); $('#qn').textContent = 'Listo'; $('#qeje').textContent = 'Tu resultado';
+  $('#qbox').style.display = 'none'; $('#qnav').style.display = 'none'; $('#res').classList.add('on');
+  const r = QUIZ.result(quiz.a);
+  const W = { 0: 18, 1: 55, 2: 92 }, L = ['Descubierto', 'Parcial', 'Cubierto'];
+  $('#bars').innerHTML = r.bars.map((v, i) => `<div class="bar" style="--c:${QUIZ.colors[i]}"><span>${QUIZ.ejes[i]}</span><div class="track"><div class="fill" data-w="${W[v]}"></div></div><b>${L[v]}</b></div>`).join('');
+  requestAnimationFrame(() => setTimeout(() => $$('#bars .fill').forEach((b, i) => { b.style.transitionDelay = (i * .08) + 's'; b.style.width = b.dataset.w + '%'; }), 80));
+  $('#rfmt').textContent = r.tag; $('#rtitle').textContent = r.title; $('#rtext').textContent = r.text; $('#rnote').textContent = r.note || '';
+  quiz.summary = r.summary; const h = $('#autodiag'); if (h) h.value = r.summary;
+  if (r.formato) { const sel = $('#f-formato'); if (sel && !sel.value) sel.value = r.formato; }
+  track('autodiag_done', { result: r.summary });
+}
+$('#resform').addEventListener('submit', async e => {
+  e.preventDefault(); const f = e.target, em = f.email.value.trim(); if (f.website.value) return;
+  if (!validEmail(em)) { f.email.classList.add('err'); f.email.focus(); return; }
+  f.email.classList.remove('err'); const b = f.querySelector('button[type=submit]'); b.disabled = true; b.firstElementChild.textContent = 'Enviando…';
+  await sendLead({ email: em, source: 'autodiagnostico', autodiag: quiz.summary || '' });
+  $('#resmsg').textContent = 'Listo: te mandamos el resultado a ' + em + '.'; f.email.value = ''; b.disabled = false; b.firstElementChild.textContent = 'Enviado ✓';
+});
+renderQ();
+
+/* ---------- formatos → preseleccionan el formato en el formulario ---------- */
+$$('[data-formato]').forEach(a => a.addEventListener('click', () => { const s = $('#f-formato'); if (s) s.value = a.dataset.formato; track('tier_click', { detail: a.dataset.formato }); }));
+
+/* ---------- preguntas frecuentes (apertura animada) ---------- */
+$$('#faqlist details').forEach(dt => {
+  const sum = dt.querySelector('summary'), a = dt.querySelector('.faq-body');
+  sum.addEventListener('click', e => {
+    e.preventDefault();
+    if (dt.open) { a.style.height = a.scrollHeight + 'px'; requestAnimationFrame(() => { a.style.height = '0px'; }); a.addEventListener('transitionend', () => { dt.open = false; }, { once: true }); if (reduced) dt.open = false; }
+    else { dt.open = true; a.style.height = '0px'; requestAnimationFrame(() => { a.style.height = a.scrollHeight + 'px'; }); a.addEventListener('transitionend', () => { a.style.height = 'auto'; }, { once: true }); track('faq_open', { detail: sum.textContent }); }
+  });
+});
+
+/* =====================================================================
+   FORMULARIO PRINCIPAL (1 o 2 pasos según la página)
+   ===================================================================== */
+(function () {
+  const form = $('#lead'); const twoStep = !!$('#next');
+  const req = CONFIG.required || ['nombre', 'email'];
+  req.forEach(n => form[n] && form[n].addEventListener('blur', () => { if (form[n].value.trim()) markErr(form[n], n === 'email' ? !validEmail(form[n].value.trim()) : false); }));
+  function validate() { let bad = false; req.forEach(n => { bad = markErr(form[n], n === 'email' ? !validEmail(form[n].value.trim()) : !form[n].value.trim()) || bad; }); if (bad) form.querySelector('.err').focus(); return !bad; }
+  if (twoStep) {
+    $('#next').addEventListener('click', () => { if (!validate()) return; form.classList.add('step2'); $('#ind2').classList.add('on'); $('#stepk').textContent = 'Paso 2 de 2'; $('#stepn').textContent = 'Opcional, pero nos ayuda a preparar la charla'; track('form_step2'); const f = form.querySelector('.s2 select, .s2 input'); if (f) f.focus(); });
+    $('#prev').addEventListener('click', () => { form.classList.remove('step2'); $('#ind2').classList.remove('on'); $('#stepk').textContent = 'Paso 1 de 2'; $('#stepn').textContent = 'Solo 3 datos'; });
+  }
+  form.addEventListener('submit', async e => {
+    e.preventDefault(); if (form.website.value) return;
+    if (!twoStep && !validate()) return;
+    const b = $('#send'); b.disabled = true; b.firstElementChild.textContent = 'Enviando…';
+    const data = CONFIG.collect(form);
+    await sendLead(data);
+    LS.set('moturi_lead', { done: Date.now(), email: data.email });
+    $('#done-mail').textContent = data.email; form.classList.add('sent'); form.scrollIntoView({ block: 'center', behavior: reduced ? 'auto' : 'smooth' });
+    track('lead_' + (data.source || 'form'));
+  });
+  const dg = $('#done-guide'); if (dg) dg.addEventListener('click', () => lmOpen());
+})();
+
+/* =====================================================================
+   POPUP DE LA GUÍA (solo si la página lo tiene)
+   ===================================================================== */
+const lm = $('#lm'), fab = $('#fab'), lmform = $('#lmform');
+let lmShown = false, lastFocus = null;
+function lmOpen() { if (!lm) return; lastFocus = document.activeElement; lm.classList.add('on'); lm.setAttribute('aria-hidden', 'false'); lmShown = true; fab.classList.remove('on'); if (stick) stick.classList.remove('show'); document.body.style.overflow = 'hidden'; setTimeout(() => { const i = lmform.querySelector('input'); if (i) i.focus(); }, 300); track('guide_open'); }
+function lmClose() { lm.classList.remove('on'); lm.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; const st = LS.get('moturi_guia') || {}; if (!st.done) LS.set('moturi_guia', { closed: Date.now() }); setTimeout(() => fab.classList.add('on'), 500); if (lastFocus && lastFocus.focus) lastFocus.focus(); onScroll(); }
+if (lm) {
+  $('#lmdl').href = CONFIG.pdf; $('#lmdl').setAttribute('download', CONFIG.pdf.split('/').pop());
+  $('#lmx').addEventListener('click', lmClose); $('#lmback').addEventListener('click', lmClose);
+  document.addEventListener('keydown', e => {
+    if (!lm.classList.contains('on')) return;
+    if (e.key === 'Escape') lmClose();
+    if (e.key === 'Tab') { const f = $$('button, [href], input, select, textarea', lm.querySelector('.card')).filter(x => !x.disabled && x.offsetParent !== null); if (!f.length) return; const first = f[0], last = f[f.length - 1]; if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); } else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); } }
+  });
+  fab.addEventListener('click', lmOpen); const sg = $('#stick-guide'); if (sg) sg.addEventListener('click', lmOpen);
+  $$('.open-guide').forEach(a => a.addEventListener('click', e => { e.preventDefault(); lmOpen(); }));
+  $('#lm-cta').addEventListener('click', () => lmClose());
+  (function autoShow() {
+    const st = LS.get('moturi_guia') || {};
+    if (new URLSearchParams(location.search).has('guia')) { setTimeout(lmOpen, 500); return; }
+    if (st.done || (st.closed && Date.now() - st.closed < 7 * 864e5) || (LS.get('moturi_lead') || {}).done) { setTimeout(() => fab.classList.add('on'), 2500); return; }
+    const t0 = Date.now(); let fired = false;
+    const fire = () => { if (fired || lmShown || Date.now() - t0 < CONFIG.guideDelayMs) return; if ($('#lead').classList.contains('step2') || $('#lead').classList.contains('sent')) return; fired = true; lmOpen(); };
+    addEventListener('scroll', () => { if (scrollY + innerHeight > document.body.scrollHeight * 0.6) fire(); }, { passive: true });
+    document.addEventListener('mouseout', e => { if (!e.relatedTarget && e.clientY < 8 && innerWidth > 1080) fire(); });
+    setTimeout(() => { if (!fired && !lmShown) fab.classList.add('on'); }, CONFIG.guideDelayMs + 1000);
+  })();
+  lmform.addEventListener('submit', async e => {
+    e.preventDefault(); if (lmform.website.value) return;
+    let bad = false; bad = markErr(lmform.nombre, !lmform.nombre.value.trim()) || bad; bad = markErr(lmform.email, !validEmail(lmform.email.value.trim())) || bad;
+    if (bad) { lmform.querySelector('.err').focus(); return; }
+    const b = $('#lmsend'); b.disabled = true; b.firstElementChild.textContent = 'Enviando…';
+    await sendLead({ source: 'guia', nombre: lmform.nombre.value.trim(), email: lmform.email.value.trim(), empresa: lmform.empresa.value.trim(), autodiag: quiz.summary || '' });
+    LS.set('moturi_guia', { done: Date.now(), email: lmform.email.value.trim() });
+    lm.classList.add('sent'); track('guide_download');
+    const a = document.createElement('a'); a.href = CONFIG.pdf; a.download = CONFIG.pdf.split('/').pop(); document.body.appendChild(a); a.click(); a.remove();
+    b.disabled = false; b.firstElementChild.textContent = 'Descargar la guía';
+  });
+}
+onScroll();
+
+/* =====================================================================
+   CALCULADORA DEL COSTO (hero + sección completa, sincronizadas)
+   ===================================================================== */
+(function () {
+  const p = $('#c-p'), d = $('#c-d'), c = $('#c-c'), r = $('#c-r'), hp = $('#h-p');
+  let touched = false, shownCost = 0, shownSave = 0, shownHero = 0;
+  const money = n => '$ ' + fmtN(n);
+  function tween(el, from, to, done, suffix) { const t0 = performance.now(), dur = reduced ? 0 : 500; const tick = now => { const k = dur ? Math.min(1, (now - t0) / dur) : 1, e = 1 - Math.pow(1 - k, 3); const v = from + (to - from) * e; el.innerHTML = money(v) + (suffix || ''); if (k < 1) requestAnimationFrame(tick); else done(to); }; requestAnimationFrame(tick); }
+  function calc() {
+    const P = +p.value, D = +d.value, C = +c.value || 0, R = +r.value;
+    $('#o-p').textContent = fmtN(P); $('#o-d').textContent = D.toLocaleString('es-AR'); $('#o-r').textContent = R + '%';
+    const cost = P * D * (C / 21), save = cost * R / 100;
+    $('#r-days').textContent = fmtN(P * D) + ' jornadas de trabajo perdidas por año';
+    $('#r-save-note').textContent = `por año, con una reducción del ${R}%`;
+    tween($('#r-cost'), shownCost, cost, v => shownCost = v); tween($('#r-save'), shownSave, save, v => shownSave = v);
+  }
+  function hero() {
+    const P = +hp.value; $('#h-o').textContent = fmtN(P);
+    const cost = P * 5 * (1200000 / 21);
+    $('#h-days').innerHTML = `Es lo que pierde una empresa de <b>${fmtN(P)} personas</b> solo en días no trabajados: <b>${fmtN(P * 5)} jornadas</b> por año.`;
+    tween($('#h-cost'), shownHero, cost, v => shownHero = v, '<small>por año</small>');
+  }
+  [p, d, c, r].forEach(i => i.addEventListener('input', () => { calc(); if (!touched) { touched = true; track('calc_used'); } }));
+  hp.addEventListener('input', () => { hero(); p.value = hp.value; calc(); if (!touched) { touched = true; track('calc_used', { detail: 'hero' }); } });
+  calc(); hero();
+})();
+
+</script>
+</body>
+</html>
